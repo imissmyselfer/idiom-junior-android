@@ -1,0 +1,6742 @@
+[
+  {
+    "id": 580,
+    "name": "五花八門",
+    "bopomofo": "ㄨˇ ㄏㄨㄚ ㄅㄚ ㄇㄣˊ",
+    "pinyin": "wǔ huā bā mén",
+    "meaning": "比喻花樣繁多，變化多端。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "花",
+        "bopomofo": "ㄏㄨㄚ"
+      },
+      {
+        "char": "樣",
+        "bopomofo": "ㄧㄤˋ"
+      },
+      {
+        "char": "繁",
+        "bopomofo": "ㄈㄢˊ"
+      },
+      {
+        "char": "多",
+        "bopomofo": "ㄉㄨㄛ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "變",
+        "bopomofo": "ㄅㄧㄢˋ"
+      },
+      {
+        "char": "化",
+        "bopomofo": "ㄏㄨㄚˋ"
+      },
+      {
+        "char": "多",
+        "bopomofo": "ㄉㄨㄛ"
+      },
+      {
+        "char": "端",
+        "bopomofo": "ㄉㄨㄢ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "A wide variety of; multifarious; all kinds of.",
+    "memo": ""
+  },
+  {
+    "id": 243,
+    "name": "八面玲瓏",
+    "bopomofo": "ㄅㄚ ㄇㄧㄢˋ ㄌㄧㄥˊ ㄌㄨㄥˊ",
+    "pinyin": "bā miàn líng lóng",
+    "meaning": "形容屋子四面八方敞亮通明。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "屋",
+        "bopomofo": "ㄨ"
+      },
+      {
+        "char": "子",
+        "bopomofo": "ㄗ˙"
+      },
+      {
+        "char": "四",
+        "bopomofo": "ㄙˋ"
+      },
+      {
+        "char": "面",
+        "bopomofo": "ㄇㄧㄢˋ"
+      },
+      {
+        "char": "八",
+        "bopomofo": "ㄅㄚ"
+      },
+      {
+        "char": "方",
+        "bopomofo": "ㄈㄤ"
+      },
+      {
+        "char": "敞",
+        "bopomofo": "ㄔㄤˇ"
+      },
+      {
+        "char": "亮",
+        "bopomofo": "ㄌㄧㄤˋ"
+      },
+      {
+        "char": "通",
+        "bopomofo": "ㄊㄨㄥ"
+      },
+      {
+        "char": "明",
+        "bopomofo": "ㄇㄧㄥˊ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "Smooth and slick in establishing social relations; be all things to all men.",
+    "memo": ""
+  },
+  {
+    "id": 1352,
+    "name": "四通八達",
+    "bopomofo": "ㄙˋ ㄊㄨㄥ ㄅㄚ ㄉㄚˊ",
+    "pinyin": "sì tōng bā dá",
+    "meaning": "四方相通的道路。",
+    "meaning_annotated": [
+      {
+        "char": "四",
+        "bopomofo": "ㄙˋ"
+      },
+      {
+        "char": "方",
+        "bopomofo": "ㄈㄤ"
+      },
+      {
+        "char": "相",
+        "bopomofo": "ㄒㄧㄤ"
+      },
+      {
+        "char": "通",
+        "bopomofo": "ㄊㄨㄥ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "道",
+        "bopomofo": "ㄉㄠˋ"
+      },
+      {
+        "char": "路",
+        "bopomofo": "ㄌㄨˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "with roads extending in all directions; with access in every direction",
+    "memo": ""
+  },
+  {
+    "id": 64,
+    "name": "出類拔萃",
+    "bopomofo": "ㄔㄨ ㄌㄟˋ ㄅㄚˊ ㄘㄨㄟˋ",
+    "pinyin": "chū lèi bá cuì",
+    "meaning": "形容才能特出，超越眾人。褒義。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "才",
+        "bopomofo": "ㄘㄞˊ"
+      },
+      {
+        "char": "能",
+        "bopomofo": "ㄋㄥˊ"
+      },
+      {
+        "char": "特",
+        "bopomofo": "ㄊㄜˋ"
+      },
+      {
+        "char": "出",
+        "bopomofo": "ㄔㄨ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "超",
+        "bopomofo": "ㄔㄠ"
+      },
+      {
+        "char": "越",
+        "bopomofo": "ㄩㄝˋ"
+      },
+      {
+        "char": "眾",
+        "bopomofo": "ㄓㄨㄥˋ"
+      },
+      {
+        "char": "人",
+        "bopomofo": "ㄖㄣˊ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      },
+      {
+        "char": "褒",
+        "bopomofo": "ㄅㄠ"
+      },
+      {
+        "char": "義",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "outstanding; to stand out from the crowd; preeminent",
+    "memo": ""
+  },
+  {
+    "id": 937,
+    "name": "霸道橫行",
+    "bopomofo": "ㄅㄚˋ ㄉㄠˋ ㄏㄥˊ ㄒㄧㄥˊ",
+    "pinyin": "bà dào héng xíng",
+    "meaning": "形容凶橫不講理。貶義。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "凶",
+        "bopomofo": "ㄒㄩㄥ"
+      },
+      {
+        "char": "橫",
+        "bopomofo": "ㄏㄥˊ"
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "講",
+        "bopomofo": "ㄐㄧㄤˇ"
+      },
+      {
+        "char": "理",
+        "bopomofo": "ㄌㄧˇ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      },
+      {
+        "char": "貶",
+        "bopomofo": "ㄅㄧㄢˇ"
+      },
+      {
+        "char": "義",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to bully and tyrannize; to act with domineering arrogance",
+    "memo": ""
+  },
+  {
+    "id": 393,
+    "name": "伯仲之間",
+    "bopomofo": "ㄅㄛˊ ㄓㄨㄥˋ ㄓ ㄐㄧㄢ",
+    "pinyin": "bó zhòng zhī jiān",
+    "meaning": "形容人才能相當，不相上下。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "人",
+        "bopomofo": "ㄖㄣˊ"
+      },
+      {
+        "char": "才",
+        "bopomofo": "ㄘㄞˊ"
+      },
+      {
+        "char": "能",
+        "bopomofo": "ㄋㄥˊ"
+      },
+      {
+        "char": "相",
+        "bopomofo": "ㄒㄧㄤ"
+      },
+      {
+        "char": "當",
+        "bopomofo": "ㄉㄤ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "相",
+        "bopomofo": "ㄒㄧㄤ"
+      },
+      {
+        "char": "上",
+        "bopomofo": "ㄕㄤˋ"
+      },
+      {
+        "char": "下",
+        "bopomofo": "ㄒㄧㄚˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "on a par with each other; almost equal in ability",
+    "memo": ""
+  },
+  {
+    "id": 2874,
+    "name": "白頭偕老",
+    "bopomofo": "ㄅㄞˊ ㄊㄡˊ ㄒㄧㄝˊ ㄌㄠˇ",
+    "pinyin": "bái tóu xié lǎo",
+    "meaning": "形容夫妻恩愛到老。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "夫",
+        "bopomofo": "ㄈㄨ"
+      },
+      {
+        "char": "妻",
+        "bopomofo": "ㄑㄧ"
+      },
+      {
+        "char": "恩",
+        "bopomofo": "ㄣ"
+      },
+      {
+        "char": "愛",
+        "bopomofo": "ㄞˋ"
+      },
+      {
+        "char": "到",
+        "bopomofo": "ㄉㄠˋ"
+      },
+      {
+        "char": "老",
+        "bopomofo": "ㄌㄠˇ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to live together till old age; to stay happily married for life",
+    "memo": ""
+  },
+  {
+    "id": 249,
+    "name": "百發百中",
+    "bopomofo": "ㄅㄞˇ ㄈㄚ ㄅㄞˇ ㄓㄨㄥˋ",
+    "pinyin": "bǎi fā bǎi zhòng",
+    "meaning": "形容技術高妙，能命中目標。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "技",
+        "bopomofo": "ㄐㄧˋ"
+      },
+      {
+        "char": "術",
+        "bopomofo": "ㄕㄨˋ"
+      },
+      {
+        "char": "高",
+        "bopomofo": "ㄍㄠ"
+      },
+      {
+        "char": "妙",
+        "bopomofo": "ㄇㄧㄠˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "能",
+        "bopomofo": "ㄋㄥˊ"
+      },
+      {
+        "char": "命",
+        "bopomofo": "ㄇㄧㄥˋ"
+      },
+      {
+        "char": "中",
+        "bopomofo": "ㄓㄨㄥˋ"
+      },
+      {
+        "char": "目",
+        "bopomofo": "ㄇㄨˋ"
+      },
+      {
+        "char": "標",
+        "bopomofo": "ㄅㄧㄠ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to hit the target every time; never miss one’s mark",
+    "memo": ""
+  },
+  {
+    "id": 2451,
+    "name": "百戰百勝",
+    "bopomofo": "ㄅㄞˇ ㄓㄢˋ ㄅㄞˇ ㄕㄥˋ",
+    "pinyin": "bǎi zhàn bǎi shèng",
+    "meaning": "形容善於作戰，所向無敵。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "善",
+        "bopomofo": "ㄕㄢˋ"
+      },
+      {
+        "char": "於",
+        "bopomofo": "ㄩˊ"
+      },
+      {
+        "char": "作",
+        "bopomofo": "ㄗㄨㄛˋ"
+      },
+      {
+        "char": "戰",
+        "bopomofo": "ㄓㄢˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "所",
+        "bopomofo": "ㄙㄨㄛˇ"
+      },
+      {
+        "char": "向",
+        "bopomofo": "ㄒㄧㄤˋ"
+      },
+      {
+        "char": "無",
+        "bopomofo": "ㄨˊ"
+      },
+      {
+        "char": "敵",
+        "bopomofo": "ㄉㄧˊ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to win every battle; to be ever-victorious",
+    "memo": ""
+  },
+  {
+    "id": 748,
+    "name": "悲天憫人",
+    "bopomofo": "ㄅㄟ ㄊㄧㄢ ㄇㄧㄣˇ ㄖㄣˊ",
+    "pinyin": "bēi tiān mǐn rén",
+    "meaning": "憂傷時局多變，哀憐百姓疾苦。",
+    "meaning_annotated": [
+      {
+        "char": "憂",
+        "bopomofo": "ㄧㄡ"
+      },
+      {
+        "char": "傷",
+        "bopomofo": "ㄕㄤ"
+      },
+      {
+        "char": "時",
+        "bopomofo": "ㄕˊ"
+      },
+      {
+        "char": "局",
+        "bopomofo": "ㄐㄩˊ"
+      },
+      {
+        "char": "多",
+        "bopomofo": "ㄉㄨㄛ"
+      },
+      {
+        "char": "變",
+        "bopomofo": "ㄅㄧㄢˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "哀",
+        "bopomofo": "ㄞ"
+      },
+      {
+        "char": "憐",
+        "bopomofo": "ㄌㄧㄢˊ"
+      },
+      {
+        "char": "百",
+        "bopomofo": "ㄅㄞˇ"
+      },
+      {
+        "char": "姓",
+        "bopomofo": "ㄒㄧㄥˋ"
+      },
+      {
+        "char": "疾",
+        "bopomofo": "ㄐㄧˊ"
+      },
+      {
+        "char": "苦",
+        "bopomofo": "ㄎㄨˇ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to lament the state of the world and pity the people; to feel deep compassion for the suffering of the masses",
+    "memo": ""
+  },
+  {
+    "id": 213,
+    "name": "背道而馳",
+    "bopomofo": "ㄅㄟˋ ㄉㄠˋ ㄦˊ ㄔˊ",
+    "pinyin": "bèi dào ér chí",
+    "meaning": "比喻彼此的目標或理想完全相反。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "彼",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "此",
+        "bopomofo": "ㄘˇ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "目",
+        "bopomofo": "ㄇㄨˋ"
+      },
+      {
+        "char": "標",
+        "bopomofo": "ㄅㄧㄠ"
+      },
+      {
+        "char": "或",
+        "bopomofo": "ㄏㄨㄛˋ"
+      },
+      {
+        "char": "理",
+        "bopomofo": "ㄌㄧˇ"
+      },
+      {
+        "char": "想",
+        "bopomofo": "ㄒㄧㄤˇ"
+      },
+      {
+        "char": "完",
+        "bopomofo": "ㄨㄢˊ"
+      },
+      {
+        "char": "全",
+        "bopomofo": "ㄑㄩㄢˊ"
+      },
+      {
+        "char": "相",
+        "bopomofo": "ㄒㄧㄤ"
+      },
+      {
+        "char": "反",
+        "bopomofo": "ㄈㄢˇ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to run counter to; to go in the opposite direction",
+    "memo": ""
+  },
+  {
+    "id": 3104,
+    "name": "背水一戰",
+    "bopomofo": "ㄅㄟˋ ㄕㄨㄟˇ ㄧ ㄓㄢˋ （變） ㄅㄟˋ ㄕㄨㄟˇ ㄧˊ ㄓㄢˋ",
+    "pinyin": "bèi shuǐ yī zhàn （變） bèi shuǐ yí zhàn",
+    "meaning": "比喻抱著必死的決心，奮戰取勝。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "抱",
+        "bopomofo": "ㄅㄠˋ"
+      },
+      {
+        "char": "著",
+        "bopomofo": "ㄓㄨˋ"
+      },
+      {
+        "char": "必",
+        "bopomofo": "ㄅㄧˋ"
+      },
+      {
+        "char": "死",
+        "bopomofo": "ㄙˇ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "決",
+        "bopomofo": "ㄐㄩㄝˊ"
+      },
+      {
+        "char": "心",
+        "bopomofo": "ㄒㄧㄣ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "奮",
+        "bopomofo": "ㄈㄣˋ"
+      },
+      {
+        "char": "戰",
+        "bopomofo": "ㄓㄢˋ"
+      },
+      {
+        "char": "取",
+        "bopomofo": "ㄑㄩˇ"
+      },
+      {
+        "char": "勝",
+        "bopomofo": "ㄕㄥˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to fight with one’s back to the river; a do-or-die battle",
+    "memo": ""
+  },
+  {
+    "id": 744,
+    "name": "包羅萬象",
+    "bopomofo": "ㄅㄠ ㄌㄨㄛˊ ㄨㄢˋ ㄒㄧㄤˋ",
+    "pinyin": "bāo luó wàn xiàng",
+    "meaning": "形容內容豐富，應有盡有。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "內",
+        "bopomofo": "ㄋㄟˋ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "豐",
+        "bopomofo": "ㄈㄥ"
+      },
+      {
+        "char": "富",
+        "bopomofo": "ㄈㄨˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "應",
+        "bopomofo": "ㄧㄥ"
+      },
+      {
+        "char": "有",
+        "bopomofo": "ㄧㄡˇ"
+      },
+      {
+        "char": "盡",
+        "bopomofo": "ㄐㄧㄣˇ"
+      },
+      {
+        "char": "有",
+        "bopomofo": "ㄧㄡˇ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to embrace all things; all-encompassing; all-inclusive",
+    "memo": ""
+  },
+  {
+    "id": 501,
+    "name": "抱頭鼠竄",
+    "bopomofo": "ㄅㄠˋ ㄊㄡˊ ㄕㄨˇ ㄘㄨㄢˋ",
+    "pinyin": "bào tóu shǔ cuàn",
+    "meaning": "形容倉皇逃跑的狼狽樣子。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "倉",
+        "bopomofo": "ㄘㄤ"
+      },
+      {
+        "char": "皇",
+        "bopomofo": "ㄏㄨㄤˊ"
+      },
+      {
+        "char": "逃",
+        "bopomofo": "ㄊㄠˊ"
+      },
+      {
+        "char": "跑",
+        "bopomofo": "ㄆㄠˇ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "狼",
+        "bopomofo": "ㄌㄤˊ"
+      },
+      {
+        "char": "狽",
+        "bopomofo": "ㄅㄟˋ"
+      },
+      {
+        "char": "樣",
+        "bopomofo": "ㄧㄤˋ"
+      },
+      {
+        "char": "子",
+        "bopomofo": "ㄗ˙"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to flee in panic; to run away like frightened rats",
+    "memo": ""
+  },
+  {
+    "id": 533,
+    "name": "暴殄天物",
+    "bopomofo": "ㄅㄠˋ ㄊㄧㄢˇ ㄊㄧㄢ ㄨˋ",
+    "pinyin": "bào tiǎn tiān wù",
+    "meaning": "比喻糟蹋物力，不知珍惜。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "糟",
+        "bopomofo": "ㄗㄠ"
+      },
+      {
+        "char": "蹋",
+        "bopomofo": "ㄊㄚˋ"
+      },
+      {
+        "char": "物",
+        "bopomofo": "ㄨˋ"
+      },
+      {
+        "char": "力",
+        "bopomofo": "ㄌㄧˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "知",
+        "bopomofo": "ㄓ"
+      },
+      {
+        "char": "珍",
+        "bopomofo": "ㄓㄣ"
+      },
+      {
+        "char": "惜",
+        "bopomofo": "ㄒㄧ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to waste heaven’s gifts; to squander resources recklessly",
+    "memo": ""
+  },
+  {
+    "id": 5,
+    "name": "班門弄斧",
+    "bopomofo": "ㄅㄢ ㄇㄣˊ ㄋㄨㄥˋ ㄈㄨˇ",
+    "pinyin": "bān mén nòng fǔ",
+    "meaning": "比喻在行家面前賣弄本事，不自量力。貶義。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "在",
+        "bopomofo": "ㄗㄞˋ"
+      },
+      {
+        "char": "行",
+        "bopomofo": "ㄏㄤˊ"
+      },
+      {
+        "char": "家",
+        "bopomofo": "ㄐㄧㄚ"
+      },
+      {
+        "char": "面",
+        "bopomofo": "ㄇㄧㄢˋ"
+      },
+      {
+        "char": "前",
+        "bopomofo": "ㄑㄧㄢˊ"
+      },
+      {
+        "char": "賣",
+        "bopomofo": "ㄇㄞˋ"
+      },
+      {
+        "char": "弄",
+        "bopomofo": "ㄋㄨㄥˋ"
+      },
+      {
+        "char": "本",
+        "bopomofo": "ㄅㄣˇ"
+      },
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "自",
+        "bopomofo": "ㄗˋ"
+      },
+      {
+        "char": "量",
+        "bopomofo": "ㄌㄧㄤˋ"
+      },
+      {
+        "char": "力",
+        "bopomofo": "ㄌㄧˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      },
+      {
+        "char": "貶",
+        "bopomofo": "ㄅㄧㄢˇ"
+      },
+      {
+        "char": "義",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to show off one’s skill before an expert; to display one’s slight skill before an expert",
+    "memo": ""
+  },
+  {
+    "id": 153,
+    "name": "半途而廢",
+    "bopomofo": "ㄅㄢˋ ㄊㄨˊ ㄦˊ ㄈㄟˋ",
+    "pinyin": "bàn tú ér fèi",
+    "meaning": "比喻做事情有始無終。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "做",
+        "bopomofo": "ㄗㄨㄛˋ"
+      },
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "情",
+        "bopomofo": "ㄑㄧㄥˊ"
+      },
+      {
+        "char": "有",
+        "bopomofo": "ㄧㄡˇ"
+      },
+      {
+        "char": "始",
+        "bopomofo": "ㄕˇ"
+      },
+      {
+        "char": "無",
+        "bopomofo": "ㄨˊ"
+      },
+      {
+        "char": "終",
+        "bopomofo": "ㄓㄨㄥ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to give up halfway; to leave something unfinished",
+    "memo": ""
+  },
+  {
+    "id": 752,
+    "name": "半斤八兩",
+    "bopomofo": "ㄅㄢˋ ㄐㄧㄣ ㄅㄚ ㄌㄧㄤˇ",
+    "pinyin": "bàn jīn bā liǎng",
+    "meaning": "比喻彼此相當，不相上下。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "彼",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "此",
+        "bopomofo": "ㄘˇ"
+      },
+      {
+        "char": "相",
+        "bopomofo": "ㄒㄧㄤ"
+      },
+      {
+        "char": "當",
+        "bopomofo": "ㄉㄤ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "相",
+        "bopomofo": "ㄒㄧㄤ"
+      },
+      {
+        "char": "上",
+        "bopomofo": "ㄕㄤˋ"
+      },
+      {
+        "char": "下",
+        "bopomofo": "ㄒㄧㄚˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "six of one and half a dozen of the other; not much to choose between them",
+    "memo": ""
+  },
+  {
+    "id": 303,
+    "name": "本末倒置",
+    "bopomofo": "ㄅㄣˇ ㄇㄛˋ ㄉㄠˋ ㄓˋ",
+    "pinyin": "běn mò dào zhì",
+    "meaning": "比喻不知事情的輕重緩急。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "知",
+        "bopomofo": "ㄓ"
+      },
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "情",
+        "bopomofo": "ㄑㄧㄥˊ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "輕",
+        "bopomofo": "ㄑㄧㄥ"
+      },
+      {
+        "char": "重",
+        "bopomofo": "ㄓㄨㄥˋ"
+      },
+      {
+        "char": "緩",
+        "bopomofo": "ㄏㄨㄢˇ"
+      },
+      {
+        "char": "急",
+        "bopomofo": "ㄐㄧˊ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to put the cart before the horse; to reverse primary and secondary",
+    "memo": ""
+  },
+  {
+    "id": 602,
+    "name": "比比皆是",
+    "bopomofo": "ㄅㄧˋ ㄅㄧˋ ㄐㄧㄝ ㄕˋ",
+    "pinyin": "bì bì jiē shì",
+    "meaning": "形容到處都是。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "到",
+        "bopomofo": "ㄉㄠˋ"
+      },
+      {
+        "char": "處",
+        "bopomofo": "ㄔㄨˋ"
+      },
+      {
+        "char": "都",
+        "bopomofo": "ㄉㄡ"
+      },
+      {
+        "char": "是",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "can be seen everywhere; commonplace; all over the place",
+    "memo": ""
+  },
+  {
+    "id": 93,
+    "name": "閉門造車",
+    "bopomofo": "ㄅㄧˋ ㄇㄣˊ ㄗㄠˋ ㄐㄩ",
+    "pinyin": "bì mén zào jū",
+    "meaning": "比喻凡事只憑主觀辦事，不問是否切合實際。貶義。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "凡",
+        "bopomofo": "ㄈㄢˊ"
+      },
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "只",
+        "bopomofo": "ㄓˇ"
+      },
+      {
+        "char": "憑",
+        "bopomofo": "ㄆㄧㄥˊ"
+      },
+      {
+        "char": "主",
+        "bopomofo": "ㄓㄨˇ"
+      },
+      {
+        "char": "觀",
+        "bopomofo": "ㄍㄨㄢ"
+      },
+      {
+        "char": "辦",
+        "bopomofo": "ㄅㄢˋ"
+      },
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "問",
+        "bopomofo": "ㄨㄣˋ"
+      },
+      {
+        "char": "是",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "否",
+        "bopomofo": "ㄈㄡˇ"
+      },
+      {
+        "char": "切",
+        "bopomofo": "ㄑㄧㄝˋ"
+      },
+      {
+        "char": "合",
+        "bopomofo": "ㄏㄜˊ"
+      },
+      {
+        "char": "實",
+        "bopomofo": "ㄕˊ"
+      },
+      {
+        "char": "際",
+        "bopomofo": "ㄐㄧˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      },
+      {
+        "char": "貶",
+        "bopomofo": "ㄅㄧㄢˇ"
+      },
+      {
+        "char": "義",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to work behind closed doors without regard to reality; to act in isolation from practical conditions",
+    "memo": ""
+  },
+  {
+    "id": 988,
+    "name": "避重就輕",
+    "bopomofo": "ㄅㄧˋ ㄓㄨㄥˋ ㄐㄧㄡˋ ㄑㄧㄥ",
+    "pinyin": "bì zhòng jiù qīng",
+    "meaning": "避開艱難繁重的工作，而選擇輕鬆容易的。",
+    "meaning_annotated": [
+      {
+        "char": "避",
+        "bopomofo": "ㄅㄧˋ"
+      },
+      {
+        "char": "開",
+        "bopomofo": "ㄎㄞ"
+      },
+      {
+        "char": "艱",
+        "bopomofo": "ㄐㄧㄢ"
+      },
+      {
+        "char": "難",
+        "bopomofo": "ㄋㄢˊ"
+      },
+      {
+        "char": "繁",
+        "bopomofo": "ㄈㄢˊ"
+      },
+      {
+        "char": "重",
+        "bopomofo": "ㄓㄨㄥˋ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "工",
+        "bopomofo": "ㄍㄨㄥ"
+      },
+      {
+        "char": "作",
+        "bopomofo": "ㄗㄨㄛˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "而",
+        "bopomofo": "ㄦˊ"
+      },
+      {
+        "char": "選",
+        "bopomofo": "ㄒㄩㄢˇ"
+      },
+      {
+        "char": "擇",
+        "bopomofo": "ㄗㄜˊ"
+      },
+      {
+        "char": "輕",
+        "bopomofo": "ㄑㄧㄥ"
+      },
+      {
+        "char": "鬆",
+        "bopomofo": "ㄙㄨㄥ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "易",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to avoid what is difficult and choose what is easy; to shirk heavy responsibilities",
+    "memo": ""
+  },
+  {
+    "id": 234,
+    "name": "別出心裁",
+    "bopomofo": "ㄅㄧㄝˊ ㄔㄨ ㄒㄧㄣ ㄘㄞˊ",
+    "pinyin": "bié chū xīn cái",
+    "meaning": "獨出巧思，不同流俗。褒義。",
+    "meaning_annotated": [
+      {
+        "char": "獨",
+        "bopomofo": "ㄉㄨˊ"
+      },
+      {
+        "char": "出",
+        "bopomofo": "ㄔㄨ"
+      },
+      {
+        "char": "巧",
+        "bopomofo": "ㄑㄧㄠˇ"
+      },
+      {
+        "char": "思",
+        "bopomofo": "ㄙ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "同",
+        "bopomofo": "ㄊㄨㄥˊ"
+      },
+      {
+        "char": "流",
+        "bopomofo": "ㄌㄧㄡˊ"
+      },
+      {
+        "char": "俗",
+        "bopomofo": "ㄙㄨˊ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      },
+      {
+        "char": "褒",
+        "bopomofo": "ㄅㄠ"
+      },
+      {
+        "char": "義",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to come up with an original idea; to show ingenious originality",
+    "memo": ""
+  },
+  {
+    "id": 655,
+    "name": "標新立異",
+    "bopomofo": "ㄅㄧㄠ ㄒㄧㄣ ㄌㄧˋ ㄧˋ",
+    "pinyin": "biāo xīn lì yì",
+    "meaning": "形容創立新奇的名目或主張，以表示與眾不同。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "創",
+        "bopomofo": "ㄔㄨㄤˋ"
+      },
+      {
+        "char": "立",
+        "bopomofo": "ㄌㄧˋ"
+      },
+      {
+        "char": "新",
+        "bopomofo": "ㄒㄧㄣ"
+      },
+      {
+        "char": "奇",
+        "bopomofo": "ㄑㄧˊ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "名",
+        "bopomofo": "ㄇㄧㄥˊ"
+      },
+      {
+        "char": "目",
+        "bopomofo": "ㄇㄨˋ"
+      },
+      {
+        "char": "或",
+        "bopomofo": "ㄏㄨㄛˋ"
+      },
+      {
+        "char": "主",
+        "bopomofo": "ㄓㄨˇ"
+      },
+      {
+        "char": "張",
+        "bopomofo": "ㄓㄤ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "以",
+        "bopomofo": "ㄧˇ"
+      },
+      {
+        "char": "表",
+        "bopomofo": "ㄅㄧㄠˇ"
+      },
+      {
+        "char": "示",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "與",
+        "bopomofo": "ㄩˇ"
+      },
+      {
+        "char": "眾",
+        "bopomofo": "ㄓㄨㄥˋ"
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "同",
+        "bopomofo": "ㄊㄨㄥˊ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to start something new and different; to strike out on a new path to be different from others",
+    "memo": ""
+  },
+  {
+    "id": 167,
+    "name": "賓至如歸",
+    "bopomofo": "ㄅㄧㄣ ㄓˋ ㄖㄨˊ ㄍㄨㄟ",
+    "pinyin": "bīn zhì rú guī",
+    "meaning": "形容主人招待周到親切，使客人感到滿意。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "主",
+        "bopomofo": "ㄓㄨˇ"
+      },
+      {
+        "char": "人",
+        "bopomofo": "ㄖㄣˊ"
+      },
+      {
+        "char": "招",
+        "bopomofo": "ㄓㄠ"
+      },
+      {
+        "char": "待",
+        "bopomofo": "ㄉㄞˋ"
+      },
+      {
+        "char": "周",
+        "bopomofo": "ㄓㄡ"
+      },
+      {
+        "char": "到",
+        "bopomofo": "ㄉㄠˋ"
+      },
+      {
+        "char": "親",
+        "bopomofo": "ㄑㄧㄣ"
+      },
+      {
+        "char": "切",
+        "bopomofo": "ㄑㄧㄝˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "使",
+        "bopomofo": "ㄕˇ"
+      },
+      {
+        "char": "客",
+        "bopomofo": "ㄎㄜˋ"
+      },
+      {
+        "char": "人",
+        "bopomofo": "ㄖㄣˊ"
+      },
+      {
+        "char": "感",
+        "bopomofo": "ㄍㄢˇ"
+      },
+      {
+        "char": "到",
+        "bopomofo": "ㄉㄠˋ"
+      },
+      {
+        "char": "滿",
+        "bopomofo": "ㄇㄢˇ"
+      },
+      {
+        "char": "意",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to make guests feel at home; hospitality that makes guests feel at home",
+    "memo": ""
+  },
+  {
+    "id": 831,
+    "name": "兵不厭詐",
+    "bopomofo": "ㄅㄧㄥ ㄅㄨˋ ㄧㄢˋ ㄓㄚˋ （變） ㄅㄧㄥ ㄅㄨˊ ㄧㄢˋ ㄓㄚˋ",
+    "pinyin": "bīng bù yàn zhà （變） bīng bú yàn zhà",
+    "meaning": "本指作戰時不排斥以欺詐的方法來取勝。後亦比喻做事為了達到目的，不排斥使用詭詐的手段。",
+    "meaning_annotated": [
+      {
+        "char": "本",
+        "bopomofo": "ㄅㄣˇ"
+      },
+      {
+        "char": "指",
+        "bopomofo": "ㄓˇ"
+      },
+      {
+        "char": "作",
+        "bopomofo": "ㄗㄨㄛˋ"
+      },
+      {
+        "char": "戰",
+        "bopomofo": "ㄓㄢˋ"
+      },
+      {
+        "char": "時",
+        "bopomofo": "ㄕˊ"
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "排",
+        "bopomofo": "ㄆㄞˊ"
+      },
+      {
+        "char": "斥",
+        "bopomofo": "ㄔˋ"
+      },
+      {
+        "char": "以",
+        "bopomofo": "ㄧˇ"
+      },
+      {
+        "char": "欺",
+        "bopomofo": "ㄑㄧ"
+      },
+      {
+        "char": "詐",
+        "bopomofo": "ㄓㄚˋ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "方",
+        "bopomofo": "ㄈㄤ"
+      },
+      {
+        "char": "法",
+        "bopomofo": "ㄈㄚˇ"
+      },
+      {
+        "char": "來",
+        "bopomofo": "ㄌㄞˊ"
+      },
+      {
+        "char": "取",
+        "bopomofo": "ㄑㄩˇ"
+      },
+      {
+        "char": "勝",
+        "bopomofo": "ㄕㄥˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      },
+      {
+        "char": "後",
+        "bopomofo": "ㄏㄡˋ"
+      },
+      {
+        "char": "亦",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "做",
+        "bopomofo": "ㄗㄨㄛˋ"
+      },
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "為",
+        "bopomofo": "ㄨㄟˋ"
+      },
+      {
+        "char": "了",
+        "bopomofo": "ㄌㄜ˙"
+      },
+      {
+        "char": "達",
+        "bopomofo": "ㄉㄚˊ"
+      },
+      {
+        "char": "到",
+        "bopomofo": "ㄉㄠˋ"
+      },
+      {
+        "char": "目",
+        "bopomofo": "ㄇㄨˋ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄧˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "排",
+        "bopomofo": "ㄆㄞˊ"
+      },
+      {
+        "char": "斥",
+        "bopomofo": "ㄔˋ"
+      },
+      {
+        "char": "使",
+        "bopomofo": "ㄕˇ"
+      },
+      {
+        "char": "用",
+        "bopomofo": "ㄩㄥˋ"
+      },
+      {
+        "char": "詭",
+        "bopomofo": "ㄍㄨㄟˇ"
+      },
+      {
+        "char": "詐",
+        "bopomofo": "ㄓㄚˋ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "手",
+        "bopomofo": "ㄕㄡˇ"
+      },
+      {
+        "char": "段",
+        "bopomofo": "ㄉㄨㄢˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "all’s fair in war; in war, deceit is permissible",
+    "memo": ""
+  },
+  {
+    "id": 784,
+    "name": "兵荒馬亂",
+    "bopomofo": "ㄅㄧㄥ ㄏㄨㄤ ㄇㄚˇ ㄌㄨㄢˋ",
+    "pinyin": "bīng huāng mǎ luàn",
+    "meaning": "形容戰爭所造成的混亂景象。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "戰",
+        "bopomofo": "ㄓㄢˋ"
+      },
+      {
+        "char": "爭",
+        "bopomofo": "ㄓㄥ"
+      },
+      {
+        "char": "所",
+        "bopomofo": "ㄙㄨㄛˇ"
+      },
+      {
+        "char": "造",
+        "bopomofo": "ㄗㄠˋ"
+      },
+      {
+        "char": "成",
+        "bopomofo": "ㄔㄥˊ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "混",
+        "bopomofo": "ㄏㄨㄣˋ"
+      },
+      {
+        "char": "亂",
+        "bopomofo": "ㄌㄨㄢˋ"
+      },
+      {
+        "char": "景",
+        "bopomofo": "ㄐㄧㄥˇ"
+      },
+      {
+        "char": "象",
+        "bopomofo": "ㄒㄧㄤˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "in the chaos of war; amid war and turmoil",
+    "memo": ""
+  },
+  {
+    "id": 954,
+    "name": "並駕齊驅",
+    "bopomofo": "ㄅㄧㄥˋ ㄐㄧㄚˋ ㄑㄧˊ ㄑㄩ",
+    "pinyin": "bìng jià qí qū",
+    "meaning": "並排駕車，齊頭奔馳。",
+    "meaning_annotated": [
+      {
+        "char": "並",
+        "bopomofo": "ㄅㄧㄥˋ"
+      },
+      {
+        "char": "排",
+        "bopomofo": "ㄆㄞˊ"
+      },
+      {
+        "char": "駕",
+        "bopomofo": "ㄐㄧㄚˋ"
+      },
+      {
+        "char": "車",
+        "bopomofo": "ㄔㄜ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "齊",
+        "bopomofo": "ㄑㄧˊ"
+      },
+      {
+        "char": "頭",
+        "bopomofo": "ㄊㄡˊ"
+      },
+      {
+        "char": "奔",
+        "bopomofo": "ㄅㄣ"
+      },
+      {
+        "char": "馳",
+        "bopomofo": "ㄔˊ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to run neck and neck; to advance side by side",
+    "memo": ""
+  },
+  {
+    "id": 84,
+    "name": "病入膏肓",
+    "bopomofo": "ㄅㄧㄥˋ ㄖㄨˋ ㄍㄠ ㄏㄨㄤ",
+    "pinyin": "bìng rù gāo huāng",
+    "meaning": "指人病重，無藥可救。",
+    "meaning_annotated": [
+      {
+        "char": "指",
+        "bopomofo": "ㄓˇ"
+      },
+      {
+        "char": "人",
+        "bopomofo": "ㄖㄣˊ"
+      },
+      {
+        "char": "病",
+        "bopomofo": "ㄅㄧㄥˋ"
+      },
+      {
+        "char": "重",
+        "bopomofo": "ㄓㄨㄥˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "無",
+        "bopomofo": "ㄨˊ"
+      },
+      {
+        "char": "藥",
+        "bopomofo": "ㄧㄠˋ"
+      },
+      {
+        "char": "可",
+        "bopomofo": "ㄎㄜˇ"
+      },
+      {
+        "char": "救",
+        "bopomofo": "ㄐㄧㄡˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "the illness has entered the vital organs; beyond cure",
+    "memo": ""
+  },
+  {
+    "id": 472,
+    "name": "捕風捉影",
+    "bopomofo": "ㄅㄨˇ ㄈㄥ ㄓㄨㄛ ㄧㄥˇ",
+    "pinyin": "bǔ fēng zhuō yǐng",
+    "meaning": "比喻所做的事或所說的話毫無根據，憑空揣測。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "所",
+        "bopomofo": "ㄙㄨㄛˇ"
+      },
+      {
+        "char": "做",
+        "bopomofo": "ㄗㄨㄛˋ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "或",
+        "bopomofo": "ㄏㄨㄛˋ"
+      },
+      {
+        "char": "所",
+        "bopomofo": "ㄙㄨㄛˇ"
+      },
+      {
+        "char": "說",
+        "bopomofo": "ㄕㄨㄛ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "話",
+        "bopomofo": "ㄏㄨㄚˋ"
+      },
+      {
+        "char": "毫",
+        "bopomofo": "ㄏㄠˊ"
+      },
+      {
+        "char": "無",
+        "bopomofo": "ㄨˊ"
+      },
+      {
+        "char": "根",
+        "bopomofo": "ㄍㄣ"
+      },
+      {
+        "char": "據",
+        "bopomofo": "ㄐㄩˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "憑",
+        "bopomofo": "ㄆㄧㄥˊ"
+      },
+      {
+        "char": "空",
+        "bopomofo": "ㄎㄨㄥ"
+      },
+      {
+        "char": "揣",
+        "bopomofo": "ㄔㄨㄞ"
+      },
+      {
+        "char": "測",
+        "bopomofo": "ㄘㄜˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to chase the wind and clutch at shadows; to make groundless accusations or speculations",
+    "memo": ""
+  },
+  {
+    "id": 1691,
+    "name": "不謀而合",
+    "bopomofo": "ㄅㄨˋ ㄇㄡˊ ㄦˊ ㄏㄜˊ",
+    "pinyin": "bù móu ér hé",
+    "meaning": "事前未經商量，後來意見作為卻一致。",
+    "meaning_annotated": [
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "前",
+        "bopomofo": "ㄑㄧㄢˊ"
+      },
+      {
+        "char": "未",
+        "bopomofo": "ㄨㄟˋ"
+      },
+      {
+        "char": "經",
+        "bopomofo": "ㄐㄧㄥ"
+      },
+      {
+        "char": "商",
+        "bopomofo": "ㄕㄤ"
+      },
+      {
+        "char": "量",
+        "bopomofo": "ㄌㄧㄤˊ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "後",
+        "bopomofo": "ㄏㄡˋ"
+      },
+      {
+        "char": "來",
+        "bopomofo": "ㄌㄞˊ"
+      },
+      {
+        "char": "意",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "見",
+        "bopomofo": "ㄐㄧㄢˋ"
+      },
+      {
+        "char": "作",
+        "bopomofo": "ㄗㄨㄛˋ"
+      },
+      {
+        "char": "為",
+        "bopomofo": "ㄨㄟˋ"
+      },
+      {
+        "char": "卻",
+        "bopomofo": "ㄑㄩㄝˋ"
+      },
+      {
+        "char": "一",
+        "bopomofo": "ㄧˊ"
+      },
+      {
+        "char": "致",
+        "bopomofo": "ㄓˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to agree without prior consultation; to coincidentally have the same view",
+    "memo": ""
+  },
+  {
+    "id": 1079,
+    "name": "不動聲色",
+    "bopomofo": "ㄅㄨˋ ㄉㄨㄥˋ ㄕㄥ ㄙㄜˋ （變） ㄅㄨˊ ㄉㄨㄥˋ ㄕㄥ ㄙㄜˋ",
+    "pinyin": "bù dòng shēng sè （變） bú dòng shēng sè",
+    "meaning": "形容人遇事不張揚的冷靜態度。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "人",
+        "bopomofo": "ㄖㄣˊ"
+      },
+      {
+        "char": "遇",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "張",
+        "bopomofo": "ㄓㄤ"
+      },
+      {
+        "char": "揚",
+        "bopomofo": "ㄧㄤˊ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "冷",
+        "bopomofo": "ㄌㄥˇ"
+      },
+      {
+        "char": "靜",
+        "bopomofo": "ㄐㄧㄥˋ"
+      },
+      {
+        "char": "態",
+        "bopomofo": "ㄊㄞˋ"
+      },
+      {
+        "char": "度",
+        "bopomofo": "ㄉㄨˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to remain calm and unruffled; to show no sign of emotion",
+    "memo": ""
+  },
+  {
+    "id": 129,
+    "name": "不倫不類",
+    "bopomofo": "ㄅㄨˋ ㄌㄨㄣˊ ㄅㄨˋ ㄌㄟˋ （變） ㄅㄨˋ ㄌㄨㄣˊ ㄅㄨˊ ㄌㄟˋ",
+    "pinyin": "bù lún bù lèi （變） bù lún bú lèi",
+    "meaning": "形容事物不成體統。貶義。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "物",
+        "bopomofo": "ㄨˋ"
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "成",
+        "bopomofo": "ㄔㄥˊ"
+      },
+      {
+        "char": "體",
+        "bopomofo": "ㄊㄧˇ"
+      },
+      {
+        "char": "統",
+        "bopomofo": "ㄊㄨㄥˇ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      },
+      {
+        "char": "貶",
+        "bopomofo": "ㄅㄧㄢˇ"
+      },
+      {
+        "char": "義",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "neither fish nor fowl; out of place and not fitting any category",
+    "memo": ""
+  },
+  {
+    "id": 169,
+    "name": "不可救藥",
+    "bopomofo": "ㄅㄨˋ ㄎㄜˇ ㄐㄧㄡˋ ㄧㄠˋ",
+    "pinyin": "bù kě jiù yào",
+    "meaning": "病重無藥可醫治。",
+    "meaning_annotated": [
+      {
+        "char": "病",
+        "bopomofo": "ㄅㄧㄥˋ"
+      },
+      {
+        "char": "重",
+        "bopomofo": "ㄓㄨㄥˋ"
+      },
+      {
+        "char": "無",
+        "bopomofo": "ㄨˊ"
+      },
+      {
+        "char": "藥",
+        "bopomofo": "ㄧㄠˋ"
+      },
+      {
+        "char": "可",
+        "bopomofo": "ㄎㄜˇ"
+      },
+      {
+        "char": "醫",
+        "bopomofo": "ㄧ"
+      },
+      {
+        "char": "治",
+        "bopomofo": "ㄓˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "incurable; hopeless; beyond remedy",
+    "memo": ""
+  },
+  {
+    "id": 819,
+    "name": "不可一世",
+    "bopomofo": "ㄅㄨˋ ㄎㄜˇ ㄧ ㄕˋ （變） ㄅㄨˋ ㄎㄜˇ ㄧˊ ㄕˋ",
+    "pinyin": "bù kě yī shì （變） bù kě yí shì",
+    "meaning": "指人驕橫自大，目空一切，以為他人無與倫比。貶義。",
+    "meaning_annotated": [
+      {
+        "char": "指",
+        "bopomofo": "ㄓˇ"
+      },
+      {
+        "char": "人",
+        "bopomofo": "ㄖㄣˊ"
+      },
+      {
+        "char": "驕",
+        "bopomofo": "ㄐㄧㄠ"
+      },
+      {
+        "char": "橫",
+        "bopomofo": "ㄏㄥˊ"
+      },
+      {
+        "char": "自",
+        "bopomofo": "ㄗˋ"
+      },
+      {
+        "char": "大",
+        "bopomofo": "ㄉㄚˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "目",
+        "bopomofo": "ㄇㄨˋ"
+      },
+      {
+        "char": "空",
+        "bopomofo": "ㄎㄨㄥ"
+      },
+      {
+        "char": "一",
+        "bopomofo": "ㄧ"
+      },
+      {
+        "char": "切",
+        "bopomofo": "ㄑㄧㄝˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "以",
+        "bopomofo": "ㄧˇ"
+      },
+      {
+        "char": "為",
+        "bopomofo": "ㄨㄟˋ"
+      },
+      {
+        "char": "他",
+        "bopomofo": "ㄊㄚ"
+      },
+      {
+        "char": "人",
+        "bopomofo": "ㄖㄣˊ"
+      },
+      {
+        "char": "無",
+        "bopomofo": "ㄨˊ"
+      },
+      {
+        "char": "與",
+        "bopomofo": "ㄩˇ"
+      },
+      {
+        "char": "倫",
+        "bopomofo": "ㄌㄨㄣˊ"
+      },
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      },
+      {
+        "char": "貶",
+        "bopomofo": "ㄅㄧㄢˇ"
+      },
+      {
+        "char": "義",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "arrogant and overbearing; conceited beyond measure",
+    "memo": ""
+  },
+  {
+    "id": 271,
+    "name": "不寒而慄",
+    "bopomofo": "ㄅㄨˋ ㄏㄢˊ ㄦˊ ㄌㄧˋ",
+    "pinyin": "bù hán ér lì",
+    "meaning": "形容內心恐懼極至。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "內",
+        "bopomofo": "ㄋㄟˋ"
+      },
+      {
+        "char": "心",
+        "bopomofo": "ㄒㄧㄣ"
+      },
+      {
+        "char": "恐",
+        "bopomofo": "ㄎㄨㄥˇ"
+      },
+      {
+        "char": "懼",
+        "bopomofo": "ㄐㄩˋ"
+      },
+      {
+        "char": "極",
+        "bopomofo": "ㄐㄧˊ"
+      },
+      {
+        "char": "至",
+        "bopomofo": "ㄓˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to shiver without being cold; to tremble with fear",
+    "memo": ""
+  },
+  {
+    "id": 1078,
+    "name": "不假思索",
+    "bopomofo": "ㄅㄨˋ ㄐㄧㄚˇ ㄙ ㄙㄨㄛˇ",
+    "pinyin": "bù jiǎ sī suǒ",
+    "meaning": "指不經過思考探求，立即做出反應。",
+    "meaning_annotated": [
+      {
+        "char": "指",
+        "bopomofo": "ㄓˇ"
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "經",
+        "bopomofo": "ㄐㄧㄥ"
+      },
+      {
+        "char": "過",
+        "bopomofo": "ㄍㄨㄛˋ"
+      },
+      {
+        "char": "思",
+        "bopomofo": "ㄙ"
+      },
+      {
+        "char": "考",
+        "bopomofo": "ㄎㄠˇ"
+      },
+      {
+        "char": "探",
+        "bopomofo": "ㄊㄢˋ"
+      },
+      {
+        "char": "求",
+        "bopomofo": "ㄑㄧㄡˊ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "立",
+        "bopomofo": "ㄌㄧˋ"
+      },
+      {
+        "char": "即",
+        "bopomofo": "ㄐㄧˊ"
+      },
+      {
+        "char": "做",
+        "bopomofo": "ㄗㄨㄛˋ"
+      },
+      {
+        "char": "出",
+        "bopomofo": "ㄔㄨ"
+      },
+      {
+        "char": "反",
+        "bopomofo": "ㄈㄢˇ"
+      },
+      {
+        "char": "應",
+        "bopomofo": "ㄧㄥ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "without thinking; without a second thought",
+    "memo": ""
+  },
+  {
+    "id": 751,
+    "name": "不見經傳",
+    "bopomofo": "ㄅㄨˋ ㄐㄧㄢˋ ㄐㄧㄥ ㄓㄨㄢˋ （變） ㄅㄨˊ ㄐㄧㄢˋ ㄐㄧㄥ ㄓㄨㄢˋ",
+    "pinyin": "bù jiàn jīng zhuàn （變） bú jiàn jīng zhuàn",
+    "meaning": "比喻沒有名氣。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "沒",
+        "bopomofo": "ㄇㄟˊ"
+      },
+      {
+        "char": "有",
+        "bopomofo": "ㄧㄡˇ"
+      },
+      {
+        "char": "名",
+        "bopomofo": "ㄇㄧㄥˊ"
+      },
+      {
+        "char": "氣",
+        "bopomofo": "ㄑㄧˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "obscure and little known; not recorded in the classics",
+    "memo": ""
+  },
+  {
+    "id": 109136,
+    "name": "不期而遇",
+    "bopomofo": "ㄅㄨˋ ㄑㄧˊ ㄦˊ ㄩˋ",
+    "pinyin": "bù qí ér yù",
+    "meaning": "指未經約定而意外相見。",
+    "meaning_annotated": [
+      {
+        "char": "指",
+        "bopomofo": "ㄓˇ"
+      },
+      {
+        "char": "未",
+        "bopomofo": "ㄨㄟˋ"
+      },
+      {
+        "char": "經",
+        "bopomofo": "ㄐㄧㄥ"
+      },
+      {
+        "char": "約",
+        "bopomofo": "ㄩㄝ"
+      },
+      {
+        "char": "定",
+        "bopomofo": "ㄉㄧㄥˋ"
+      },
+      {
+        "char": "而",
+        "bopomofo": "ㄦˊ"
+      },
+      {
+        "char": "意",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "外",
+        "bopomofo": "ㄨㄞˋ"
+      },
+      {
+        "char": "相",
+        "bopomofo": "ㄒㄧㄤˋ"
+      },
+      {
+        "char": "見",
+        "bopomofo": "ㄐㄧㄢˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to meet by chance; a chance encounter",
+    "memo": ""
+  },
+  {
+    "id": 205,
+    "name": "不求甚解",
+    "bopomofo": "ㄅㄨˋ ㄑㄧㄡˊ ㄕㄣˋ ㄐㄧㄝˇ",
+    "pinyin": "bù qiú shèn jiě",
+    "meaning": "讀書著重理解義理，而不過度鑽研字句上的解釋。",
+    "meaning_annotated": [
+      {
+        "char": "讀",
+        "bopomofo": "ㄉㄨˊ"
+      },
+      {
+        "char": "書",
+        "bopomofo": "ㄕㄨ"
+      },
+      {
+        "char": "著",
+        "bopomofo": "ㄓㄨˋ"
+      },
+      {
+        "char": "重",
+        "bopomofo": "ㄓㄨㄥˋ"
+      },
+      {
+        "char": "理",
+        "bopomofo": "ㄌㄧˇ"
+      },
+      {
+        "char": "解",
+        "bopomofo": "ㄐㄧㄝˇ"
+      },
+      {
+        "char": "義",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "理",
+        "bopomofo": "ㄌㄧˇ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "而",
+        "bopomofo": "ㄦˊ"
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "過",
+        "bopomofo": "ㄍㄨㄛˋ"
+      },
+      {
+        "char": "度",
+        "bopomofo": "ㄉㄨˋ"
+      },
+      {
+        "char": "鑽",
+        "bopomofo": "ㄗㄨㄢ"
+      },
+      {
+        "char": "研",
+        "bopomofo": "ㄧㄢˊ"
+      },
+      {
+        "char": "字",
+        "bopomofo": "ㄗˋ"
+      },
+      {
+        "char": "句",
+        "bopomofo": "ㄐㄩˋ"
+      },
+      {
+        "char": "上",
+        "bopomofo": "ㄕㄤˋ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "解",
+        "bopomofo": "ㄐㄧㄝˇ"
+      },
+      {
+        "char": "釋",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to seek only a superficial understanding; not to go into details",
+    "memo": ""
+  },
+  {
+    "id": 600,
+    "name": "不屈不撓",
+    "bopomofo": "ㄅㄨˋ ㄑㄩ ㄅㄨˋ ㄋㄠˊ",
+    "pinyin": "bù qū bù náo",
+    "meaning": "指意志堅毅，絕不屈服。",
+    "meaning_annotated": [
+      {
+        "char": "指",
+        "bopomofo": "ㄓˇ"
+      },
+      {
+        "char": "意",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "志",
+        "bopomofo": "ㄓˋ"
+      },
+      {
+        "char": "堅",
+        "bopomofo": "ㄐㄧㄢ"
+      },
+      {
+        "char": "毅",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "絕",
+        "bopomofo": "ㄐㄩㄝˊ"
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "屈",
+        "bopomofo": "ㄑㄩ"
+      },
+      {
+        "char": "服",
+        "bopomofo": "ㄈㄨˊ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "unyielding and indomitable; never to give in",
+    "memo": ""
+  },
+  {
+    "id": 541,
+    "name": "不修邊幅",
+    "bopomofo": "ㄅㄨˋ ㄒㄧㄡ ㄅㄧㄢ ㄈㄨˊ",
+    "pinyin": "bù xiū biān fú",
+    "meaning": "形容不講究衣飾儀容。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "講",
+        "bopomofo": "ㄐㄧㄤˇ"
+      },
+      {
+        "char": "究",
+        "bopomofo": "ㄐㄧㄡ"
+      },
+      {
+        "char": "衣",
+        "bopomofo": "ㄧ"
+      },
+      {
+        "char": "飾",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "儀",
+        "bopomofo": "ㄧˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "slovenly in dress and appearance; not care about outward appearance",
+    "memo": ""
+  },
+  {
+    "id": 40,
+    "name": "不學無術",
+    "bopomofo": "ㄅㄨˋ ㄒㄩㄝˊ ㄨˊ ㄕㄨˋ",
+    "pinyin": "bù xué wú shù",
+    "meaning": "人未經學習而沒有學問才幹。貶義。",
+    "meaning_annotated": [
+      {
+        "char": "人",
+        "bopomofo": "ㄖㄣˊ"
+      },
+      {
+        "char": "未",
+        "bopomofo": "ㄨㄟˋ"
+      },
+      {
+        "char": "經",
+        "bopomofo": "ㄐㄧㄥ"
+      },
+      {
+        "char": "學",
+        "bopomofo": "ㄒㄩㄝˊ"
+      },
+      {
+        "char": "習",
+        "bopomofo": "ㄒㄧˊ"
+      },
+      {
+        "char": "而",
+        "bopomofo": "ㄦˊ"
+      },
+      {
+        "char": "沒",
+        "bopomofo": "ㄇㄟˊ"
+      },
+      {
+        "char": "有",
+        "bopomofo": "ㄧㄡˇ"
+      },
+      {
+        "char": "學",
+        "bopomofo": "ㄒㄩㄝˊ"
+      },
+      {
+        "char": "問",
+        "bopomofo": "ㄨㄣˋ"
+      },
+      {
+        "char": "才",
+        "bopomofo": "ㄘㄞˊ"
+      },
+      {
+        "char": "幹",
+        "bopomofo": "ㄍㄢˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      },
+      {
+        "char": "貶",
+        "bopomofo": "ㄅㄧㄢˇ"
+      },
+      {
+        "char": "義",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "unlearned and incompetent; without learning and ability",
+    "memo": ""
+  },
+  {
+    "id": 741,
+    "name": "不知所措",
+    "bopomofo": "ㄅㄨˋ ㄓ ㄙㄨㄛˇ ㄘㄨㄛˋ",
+    "pinyin": "bù zhī suǒ cuò",
+    "meaning": "形容人惶恐不安，不知道怎麼辦才好。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "人",
+        "bopomofo": "ㄖㄣˊ"
+      },
+      {
+        "char": "惶",
+        "bopomofo": "ㄏㄨㄤˊ"
+      },
+      {
+        "char": "恐",
+        "bopomofo": "ㄎㄨㄥˇ"
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "安",
+        "bopomofo": "ㄢ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "知",
+        "bopomofo": "ㄓ"
+      },
+      {
+        "char": "道",
+        "bopomofo": "ㄉㄠˋ"
+      },
+      {
+        "char": "怎",
+        "bopomofo": "ㄗㄣˇ"
+      },
+      {
+        "char": "麼",
+        "bopomofo": "ㄇㄜ˙"
+      },
+      {
+        "char": "辦",
+        "bopomofo": "ㄅㄢˋ"
+      },
+      {
+        "char": "才",
+        "bopomofo": "ㄘㄞˊ"
+      },
+      {
+        "char": "好",
+        "bopomofo": "ㄏㄠˇ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "at a loss; not know what to do",
+    "memo": ""
+  },
+  {
+    "id": 410,
+    "name": "不足掛齒",
+    "bopomofo": "ㄅㄨˋ ㄗㄨˊ ㄍㄨㄚˋ ㄔˇ",
+    "pinyin": "bù zú guà chǐ",
+    "meaning": "指人或事物輕微，不值得一提。",
+    "meaning_annotated": [
+      {
+        "char": "指",
+        "bopomofo": "ㄓˇ"
+      },
+      {
+        "char": "人",
+        "bopomofo": "ㄖㄣˊ"
+      },
+      {
+        "char": "或",
+        "bopomofo": "ㄏㄨㄛˋ"
+      },
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "物",
+        "bopomofo": "ㄨˋ"
+      },
+      {
+        "char": "輕",
+        "bopomofo": "ㄑㄧㄥ"
+      },
+      {
+        "char": "微",
+        "bopomofo": "ㄨㄟ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "值",
+        "bopomofo": "ㄓˊ"
+      },
+      {
+        "char": "得",
+        "bopomofo": "ㄉㄜˊ"
+      },
+      {
+        "char": "一",
+        "bopomofo": "ㄧ"
+      },
+      {
+        "char": "提",
+        "bopomofo": "ㄊㄧˊ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "not worth mentioning; too trivial to talk about",
+    "memo": ""
+  },
+  {
+    "id": 231,
+    "name": "不速之客",
+    "bopomofo": "ㄅㄨˋ ㄙㄨˋ ㄓ ㄎㄜˋ （變） ㄅㄨˊ ㄙㄨˋ ㄓ ㄎㄜˋ",
+    "pinyin": "bù sù zhī kè （變） bú sù zhī kè",
+    "meaning": "沒有邀請就自己來的客人。",
+    "meaning_annotated": [
+      {
+        "char": "沒",
+        "bopomofo": "ㄇㄟˊ"
+      },
+      {
+        "char": "有",
+        "bopomofo": "ㄧㄡˇ"
+      },
+      {
+        "char": "邀",
+        "bopomofo": "ㄧㄠ"
+      },
+      {
+        "char": "請",
+        "bopomofo": "ㄑㄧㄥˇ"
+      },
+      {
+        "char": "就",
+        "bopomofo": "ㄐㄧㄡˋ"
+      },
+      {
+        "char": "自",
+        "bopomofo": "ㄗˋ"
+      },
+      {
+        "char": "己",
+        "bopomofo": "ㄐㄧˇ"
+      },
+      {
+        "char": "來",
+        "bopomofo": "ㄌㄞˊ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "客",
+        "bopomofo": "ㄎㄜˋ"
+      },
+      {
+        "char": "人",
+        "bopomofo": "ㄖㄣˊ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "an uninvited guest",
+    "memo": ""
+  },
+  {
+    "id": 534,
+    "name": "不翼而飛",
+    "bopomofo": "ㄅㄨˋ ㄧˋ ㄦˊ ㄈㄟ （變） ㄅㄨˊ ㄧˋ ㄦˊ ㄈㄟ",
+    "pinyin": "bù yì ér fēi （變） bú yì ér fēi",
+    "meaning": "比喻物品無故遺失。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "物",
+        "bopomofo": "ㄨˋ"
+      },
+      {
+        "char": "品",
+        "bopomofo": "ㄆㄧㄣˇ"
+      },
+      {
+        "char": "無",
+        "bopomofo": "ㄨˊ"
+      },
+      {
+        "char": "故",
+        "bopomofo": "ㄍㄨˋ"
+      },
+      {
+        "char": "遺",
+        "bopomofo": "ㄧˊ"
+      },
+      {
+        "char": "失",
+        "bopomofo": "ㄕ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to disappear into thin air; vanish without a trace",
+    "memo": ""
+  },
+  {
+    "id": 857,
+    "name": "不言而喻",
+    "bopomofo": "ㄅㄨˋ ㄧㄢˊ ㄦˊ ㄩˋ",
+    "pinyin": "bù yán ér yù",
+    "meaning": "事態明顯，不待說明即可曉悟。",
+    "meaning_annotated": [
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "態",
+        "bopomofo": "ㄊㄞˋ"
+      },
+      {
+        "char": "明",
+        "bopomofo": "ㄇㄧㄥˊ"
+      },
+      {
+        "char": "顯",
+        "bopomofo": "ㄒㄧㄢˇ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "待",
+        "bopomofo": "ㄉㄞˋ"
+      },
+      {
+        "char": "說",
+        "bopomofo": "ㄕㄨㄛ"
+      },
+      {
+        "char": "明",
+        "bopomofo": "ㄇㄧㄥˊ"
+      },
+      {
+        "char": "即",
+        "bopomofo": "ㄐㄧˊ"
+      },
+      {
+        "char": "可",
+        "bopomofo": "ㄎㄜˇ"
+      },
+      {
+        "char": "曉",
+        "bopomofo": "ㄒㄧㄠˇ"
+      },
+      {
+        "char": "悟",
+        "bopomofo": "ㄨˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "it goes without saying; self-evident",
+    "memo": ""
+  },
+  {
+    "id": 1355,
+    "name": "不約而同",
+    "bopomofo": "ㄅㄨˋ ㄩㄝ ㄦˊ ㄊㄨㄥˊ",
+    "pinyin": "bù yuē ér tóng",
+    "meaning": "彼此並未事先約定，而意見或行為卻相同。",
+    "meaning_annotated": [
+      {
+        "char": "彼",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "此",
+        "bopomofo": "ㄘˇ"
+      },
+      {
+        "char": "並",
+        "bopomofo": "ㄅㄧㄥˋ"
+      },
+      {
+        "char": "未",
+        "bopomofo": "ㄨㄟˋ"
+      },
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "先",
+        "bopomofo": "ㄒㄧㄢ"
+      },
+      {
+        "char": "約",
+        "bopomofo": "ㄩㄝ"
+      },
+      {
+        "char": "定",
+        "bopomofo": "ㄉㄧㄥˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "而",
+        "bopomofo": "ㄦˊ"
+      },
+      {
+        "char": "意",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "見",
+        "bopomofo": "ㄐㄧㄢˋ"
+      },
+      {
+        "char": "或",
+        "bopomofo": "ㄏㄨㄛˋ"
+      },
+      {
+        "char": "行",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "為",
+        "bopomofo": "ㄨㄟˋ"
+      },
+      {
+        "char": "卻",
+        "bopomofo": "ㄑㄩㄝˋ"
+      },
+      {
+        "char": "相",
+        "bopomofo": "ㄒㄧㄤ"
+      },
+      {
+        "char": "同",
+        "bopomofo": "ㄊㄨㄥˊ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to do or think the same without prior agreement; to coincide",
+    "memo": ""
+  },
+  {
+    "id": 745,
+    "name": "迫不及待",
+    "bopomofo": "ㄆㄛˋ ㄅㄨˋ ㄐㄧˊ ㄉㄞˋ",
+    "pinyin": "pò bù jí dài",
+    "meaning": "形容心情急切，不願等待。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "心",
+        "bopomofo": "ㄒㄧㄣ"
+      },
+      {
+        "char": "情",
+        "bopomofo": "ㄑㄧㄥˊ"
+      },
+      {
+        "char": "急",
+        "bopomofo": "ㄐㄧˊ"
+      },
+      {
+        "char": "切",
+        "bopomofo": "ㄑㄧㄝˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "願",
+        "bopomofo": "ㄩㄢˋ"
+      },
+      {
+        "char": "等",
+        "bopomofo": "ㄉㄥˇ"
+      },
+      {
+        "char": "待",
+        "bopomofo": "ㄉㄞˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "too impatient to wait; eager and impatient",
+    "memo": ""
+  },
+  {
+    "id": 5598,
+    "name": "破釜沉舟",
+    "bopomofo": "ㄆㄛˋ ㄈㄨˇ ㄔㄣˊ ㄓㄡ",
+    "pinyin": "pò fǔ chén zhōu",
+    "meaning": "形容做事果決，義無反顧。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "做",
+        "bopomofo": "ㄗㄨㄛˋ"
+      },
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "果",
+        "bopomofo": "ㄍㄨㄛˇ"
+      },
+      {
+        "char": "決",
+        "bopomofo": "ㄐㄩㄝˊ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "義",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "無",
+        "bopomofo": "ㄨˊ"
+      },
+      {
+        "char": "反",
+        "bopomofo": "ㄈㄢˇ"
+      },
+      {
+        "char": "顧",
+        "bopomofo": "ㄍㄨˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to break the cauldrons and sink the boats; to make a last-ditch stand",
+    "memo": ""
+  },
+  {
+    "id": 51,
+    "name": "破鏡重圓",
+    "bopomofo": "ㄆㄛˋ ㄐㄧㄥˋ ㄔㄨㄥˊ ㄩㄢˊ",
+    "pinyin": "pò jìng chóng yuán",
+    "meaning": "比喻夫妻離散或情感決裂後重新團圓合好。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "夫",
+        "bopomofo": "ㄈㄨ"
+      },
+      {
+        "char": "妻",
+        "bopomofo": "ㄑㄧ"
+      },
+      {
+        "char": "離",
+        "bopomofo": "ㄌㄧˊ"
+      },
+      {
+        "char": "散",
+        "bopomofo": "ㄙㄢˋ"
+      },
+      {
+        "char": "或",
+        "bopomofo": "ㄏㄨㄛˋ"
+      },
+      {
+        "char": "情",
+        "bopomofo": "ㄑㄧㄥˊ"
+      },
+      {
+        "char": "感",
+        "bopomofo": "ㄍㄢˇ"
+      },
+      {
+        "char": "決",
+        "bopomofo": "ㄐㄩㄝˊ"
+      },
+      {
+        "char": "裂",
+        "bopomofo": "ㄌㄧㄝˋ"
+      },
+      {
+        "char": "後",
+        "bopomofo": "ㄏㄡˋ"
+      },
+      {
+        "char": "重",
+        "bopomofo": "ㄔㄨㄥˊ"
+      },
+      {
+        "char": "新",
+        "bopomofo": "ㄒㄧㄣ"
+      },
+      {
+        "char": "團",
+        "bopomofo": "ㄊㄨㄢˊ"
+      },
+      {
+        "char": "圓",
+        "bopomofo": "ㄩㄢˊ"
+      },
+      {
+        "char": "合",
+        "bopomofo": "ㄏㄜˊ"
+      },
+      {
+        "char": "好",
+        "bopomofo": "ㄏㄠˇ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "a broken mirror made whole again; a separated couple reunited",
+    "memo": ""
+  },
+  {
+    "id": 77,
+    "name": "攀龍附鳳",
+    "bopomofo": "ㄆㄢ ㄌㄨㄥˊ ㄈㄨˋ ㄈㄥˋ",
+    "pinyin": "pān lóng fù fèng",
+    "meaning": "比喻巴結權貴，以求晉升。貶義。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "巴",
+        "bopomofo": "ㄅㄚ"
+      },
+      {
+        "char": "結",
+        "bopomofo": "ㄐㄧㄝˊ"
+      },
+      {
+        "char": "權",
+        "bopomofo": "ㄑㄩㄢˊ"
+      },
+      {
+        "char": "貴",
+        "bopomofo": "ㄍㄨㄟˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "以",
+        "bopomofo": "ㄧˇ"
+      },
+      {
+        "char": "求",
+        "bopomofo": "ㄑㄧㄡˊ"
+      },
+      {
+        "char": "晉",
+        "bopomofo": "ㄐㄧㄣˋ"
+      },
+      {
+        "char": "升",
+        "bopomofo": "ㄕㄥ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      },
+      {
+        "char": "貶",
+        "bopomofo": "ㄅㄧㄢˇ"
+      },
+      {
+        "char": "義",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to curry favor with the powerful; to cling to those in power",
+    "memo": ""
+  },
+  {
+    "id": 224,
+    "name": "旁若無人",
+    "bopomofo": "ㄆㄤˊ ㄖㄨㄛˋ ㄨˊ ㄖㄣˊ",
+    "pinyin": "páng ruò wú rén",
+    "meaning": "形容說話舉動毫無顧忌。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "說",
+        "bopomofo": "ㄕㄨㄛ"
+      },
+      {
+        "char": "話",
+        "bopomofo": "ㄏㄨㄚˋ"
+      },
+      {
+        "char": "舉",
+        "bopomofo": "ㄐㄩˇ"
+      },
+      {
+        "char": "動",
+        "bopomofo": "ㄉㄨㄥˋ"
+      },
+      {
+        "char": "毫",
+        "bopomofo": "ㄏㄠˊ"
+      },
+      {
+        "char": "無",
+        "bopomofo": "ㄨˊ"
+      },
+      {
+        "char": "顧",
+        "bopomofo": "ㄍㄨˋ"
+      },
+      {
+        "char": "忌",
+        "bopomofo": "ㄐㄧˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "as if no one else were present; act with utter disregard for others",
+    "memo": ""
+  },
+  {
+    "id": 216,
+    "name": "披星戴月",
+    "bopomofo": "ㄆㄧ ㄒㄧㄥ ㄉㄞˋ ㄩㄝˋ",
+    "pinyin": "pī xīng dài yuè",
+    "meaning": "形容早出晚歸、連夜趕路或工作備極勞累。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "早",
+        "bopomofo": "ㄗㄠˇ"
+      },
+      {
+        "char": "出",
+        "bopomofo": "ㄔㄨ"
+      },
+      {
+        "char": "晚",
+        "bopomofo": "ㄨㄢˇ"
+      },
+      {
+        "char": "歸",
+        "bopomofo": "ㄍㄨㄟ"
+      },
+      {
+        "char": "、",
+        "bopomofo": ""
+      },
+      {
+        "char": "連",
+        "bopomofo": "ㄌㄧㄢˊ"
+      },
+      {
+        "char": "夜",
+        "bopomofo": "ㄧㄝˋ"
+      },
+      {
+        "char": "趕",
+        "bopomofo": "ㄍㄢˇ"
+      },
+      {
+        "char": "路",
+        "bopomofo": "ㄌㄨˋ"
+      },
+      {
+        "char": "或",
+        "bopomofo": "ㄏㄨㄛˋ"
+      },
+      {
+        "char": "工",
+        "bopomofo": "ㄍㄨㄥ"
+      },
+      {
+        "char": "作",
+        "bopomofo": "ㄗㄨㄛˋ"
+      },
+      {
+        "char": "備",
+        "bopomofo": "ㄅㄟˋ"
+      },
+      {
+        "char": "極",
+        "bopomofo": "ㄐㄧˊ"
+      },
+      {
+        "char": "勞",
+        "bopomofo": "ㄌㄠˊ"
+      },
+      {
+        "char": "累",
+        "bopomofo": "ㄌㄟˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to travel or work from dawn till late at night; to toil from early morning until late at night",
+    "memo": ""
+  },
+  {
+    "id": 717,
+    "name": "疲於奔命",
+    "bopomofo": "ㄆㄧˊ ㄩˊ ㄅㄣ ㄇㄧㄥˋ",
+    "pinyin": "pí yú bēn mìng",
+    "meaning": "形容事情繁多，奔波勞累。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "情",
+        "bopomofo": "ㄑㄧㄥˊ"
+      },
+      {
+        "char": "繁",
+        "bopomofo": "ㄈㄢˊ"
+      },
+      {
+        "char": "多",
+        "bopomofo": "ㄉㄨㄛ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "奔",
+        "bopomofo": "ㄅㄣ"
+      },
+      {
+        "char": "波",
+        "bopomofo": "ㄅㄛ"
+      },
+      {
+        "char": "勞",
+        "bopomofo": "ㄌㄠˊ"
+      },
+      {
+        "char": "累",
+        "bopomofo": "ㄌㄟˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "exhausted from rushing about; run off one’s feet",
+    "memo": ""
+  },
+  {
+    "id": 595,
+    "name": "平易近人",
+    "bopomofo": "ㄆㄧㄥˊ ㄧˋ ㄐㄧㄣˋ ㄖㄣˊ",
+    "pinyin": "píng yì jìn rén",
+    "meaning": "形容態度和藹親切，容易接近。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "態",
+        "bopomofo": "ㄊㄞˋ"
+      },
+      {
+        "char": "度",
+        "bopomofo": "ㄉㄨˋ"
+      },
+      {
+        "char": "和",
+        "bopomofo": "ㄏㄜˊ"
+      },
+      {
+        "char": "藹",
+        "bopomofo": "ㄞˇ"
+      },
+      {
+        "char": "親",
+        "bopomofo": "ㄑㄧㄣ"
+      },
+      {
+        "char": "切",
+        "bopomofo": "ㄑㄧㄝˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "易",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "接",
+        "bopomofo": "ㄐㄧㄝ"
+      },
+      {
+        "char": "近",
+        "bopomofo": "ㄐㄧㄣˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "amiable and easy to approach; approachable",
+    "memo": ""
+  },
+  {
+    "id": 677,
+    "name": "萍水相逢",
+    "bopomofo": "ㄆㄧㄥˊ ㄕㄨㄟˇ ㄒㄧㄤ ㄈㄥˊ",
+    "pinyin": "píng shuǐ xiāng féng",
+    "meaning": "比喻兩個人本來不相識，因機緣巧合偶然相逢，亦指交情尚屬微淺。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "兩",
+        "bopomofo": "ㄌㄧㄤˇ"
+      },
+      {
+        "char": "個",
+        "bopomofo": "ㄍㄜˋ"
+      },
+      {
+        "char": "人",
+        "bopomofo": "ㄖㄣˊ"
+      },
+      {
+        "char": "本",
+        "bopomofo": "ㄅㄣˇ"
+      },
+      {
+        "char": "來",
+        "bopomofo": "ㄌㄞˊ"
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "相",
+        "bopomofo": "ㄒㄧㄤ"
+      },
+      {
+        "char": "識",
+        "bopomofo": "ㄕˊ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "因",
+        "bopomofo": "ㄧㄣ"
+      },
+      {
+        "char": "機",
+        "bopomofo": "ㄐㄧ"
+      },
+      {
+        "char": "緣",
+        "bopomofo": "ㄩㄢˊ"
+      },
+      {
+        "char": "巧",
+        "bopomofo": "ㄑㄧㄠˇ"
+      },
+      {
+        "char": "合",
+        "bopomofo": "ㄏㄜˊ"
+      },
+      {
+        "char": "偶",
+        "bopomofo": "ㄡˇ"
+      },
+      {
+        "char": "然",
+        "bopomofo": "ㄖㄢˊ"
+      },
+      {
+        "char": "相",
+        "bopomofo": "ㄒㄧㄤ"
+      },
+      {
+        "char": "逢",
+        "bopomofo": "ㄈㄥˊ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "亦",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "指",
+        "bopomofo": "ㄓˇ"
+      },
+      {
+        "char": "交",
+        "bopomofo": "ㄐㄧㄠ"
+      },
+      {
+        "char": "情",
+        "bopomofo": "ㄑㄧㄥˊ"
+      },
+      {
+        "char": "尚",
+        "bopomofo": "ㄕㄤˋ"
+      },
+      {
+        "char": "屬",
+        "bopomofo": "ㄕㄨˇ"
+      },
+      {
+        "char": "微",
+        "bopomofo": "ㄨㄟ"
+      },
+      {
+        "char": "淺",
+        "bopomofo": "ㄑㄧㄢˇ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "a chance meeting between strangers; to meet by pure chance",
+    "memo": ""
+  },
+  {
+    "id": 157,
+    "name": "莫逆之交",
+    "bopomofo": "ㄇㄛˋ ㄋㄧˋ ㄓ ㄐㄧㄠ",
+    "pinyin": "mò nì zhī jiāo",
+    "meaning": "心意相投的朋友。",
+    "meaning_annotated": [
+      {
+        "char": "心",
+        "bopomofo": "ㄒㄧㄣ"
+      },
+      {
+        "char": "意",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "相",
+        "bopomofo": "ㄒㄧㄤ"
+      },
+      {
+        "char": "投",
+        "bopomofo": "ㄊㄡˊ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "朋",
+        "bopomofo": "ㄆㄥˊ"
+      },
+      {
+        "char": "友",
+        "bopomofo": "ㄧㄡˇ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "intimate friends; bosom friends",
+    "memo": ""
+  },
+  {
+    "id": 508,
+    "name": "墨守成規",
+    "bopomofo": "ㄇㄛˋ ㄕㄡˇ ㄔㄥˊ ㄍㄨㄟ",
+    "pinyin": "mò shǒu chéng guī",
+    "meaning": "形容行事保守。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "行",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "保",
+        "bopomofo": "ㄅㄠˇ"
+      },
+      {
+        "char": "守",
+        "bopomofo": "ㄕㄡˇ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to stick to old ways; to cling to established practices",
+    "memo": ""
+  },
+  {
+    "id": 1229,
+    "name": "眉開眼笑",
+    "bopomofo": "ㄇㄟˊ ㄎㄞ ㄧㄢˇ ㄒㄧㄠˋ",
+    "pinyin": "méi kāi yǎn xiào",
+    "meaning": "形容愉悅欣喜的神情。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "愉",
+        "bopomofo": "ㄩˊ"
+      },
+      {
+        "char": "悅",
+        "bopomofo": "ㄩㄝˋ"
+      },
+      {
+        "char": "欣",
+        "bopomofo": "ㄒㄧㄣ"
+      },
+      {
+        "char": "喜",
+        "bopomofo": "ㄒㄧˇ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "神",
+        "bopomofo": "ㄕㄣˊ"
+      },
+      {
+        "char": "情",
+        "bopomofo": "ㄑㄧㄥˊ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "all smiles; beam with joy",
+    "memo": ""
+  },
+  {
+    "id": 1436,
+    "name": "美中不足",
+    "bopomofo": "ㄇㄟˇ ㄓㄨㄥ ㄅㄨˋ ㄗㄨˊ",
+    "pinyin": "měi zhōng bù zú",
+    "meaning": "事物雖美，但仍有缺陷。",
+    "meaning_annotated": [
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "物",
+        "bopomofo": "ㄨˋ"
+      },
+      {
+        "char": "雖",
+        "bopomofo": "ㄙㄨㄟ"
+      },
+      {
+        "char": "美",
+        "bopomofo": "ㄇㄟˇ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "但",
+        "bopomofo": "ㄉㄢˋ"
+      },
+      {
+        "char": "仍",
+        "bopomofo": "ㄖㄥˊ"
+      },
+      {
+        "char": "有",
+        "bopomofo": "ㄧㄡˇ"
+      },
+      {
+        "char": "缺",
+        "bopomofo": "ㄑㄩㄝ"
+      },
+      {
+        "char": "陷",
+        "bopomofo": "ㄒㄧㄢˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "a blemish in an otherwise fine thing; not quite perfect",
+    "memo": ""
+  },
+  {
+    "id": 396,
+    "name": "茅塞頓開",
+    "bopomofo": "ㄇㄠˊ ㄙㄜˋ ㄉㄨㄣˋ ㄎㄞ",
+    "pinyin": "máo sè dùn kāi",
+    "meaning": "比喻閉塞的心思，頓時豁然醒悟。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "閉",
+        "bopomofo": "ㄅㄧˋ"
+      },
+      {
+        "char": "塞",
+        "bopomofo": "ㄙㄞ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "心",
+        "bopomofo": "ㄒㄧㄣ"
+      },
+      {
+        "char": "思",
+        "bopomofo": "ㄙ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "頓",
+        "bopomofo": "ㄉㄨㄣˋ"
+      },
+      {
+        "char": "時",
+        "bopomofo": "ㄕˊ"
+      },
+      {
+        "char": "豁",
+        "bopomofo": "ㄏㄨㄛˋ"
+      },
+      {
+        "char": "然",
+        "bopomofo": "ㄖㄢˊ"
+      },
+      {
+        "char": "醒",
+        "bopomofo": "ㄒㄧㄥˇ"
+      },
+      {
+        "char": "悟",
+        "bopomofo": "ㄨˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "have one’s mind suddenly opened; to see the light all of a sudden",
+    "memo": ""
+  },
+  {
+    "id": 778,
+    "name": "漫不經心",
+    "bopomofo": "ㄇㄢˋ ㄅㄨˋ ㄐㄧㄥ ㄒㄧㄣ",
+    "pinyin": "màn bù jīng xīn",
+    "meaning": "隨隨便便，不加留意。",
+    "meaning_annotated": [
+      {
+        "char": "隨",
+        "bopomofo": "ㄙㄨㄟˊ"
+      },
+      {
+        "char": "隨",
+        "bopomofo": "ㄙㄨㄟˊ"
+      },
+      {
+        "char": "便",
+        "bopomofo": "ㄅㄧㄢˋ"
+      },
+      {
+        "char": "便",
+        "bopomofo": "ㄅㄧㄢˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "加",
+        "bopomofo": "ㄐㄧㄚ"
+      },
+      {
+        "char": "留",
+        "bopomofo": "ㄌㄧㄡˊ"
+      },
+      {
+        "char": "意",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "casual and careless; inattentive",
+    "memo": ""
+  },
+  {
+    "id": 128,
+    "name": "門庭若市",
+    "bopomofo": "ㄇㄣˊ ㄊㄧㄥˊ ㄖㄨㄛˋ ㄕˋ",
+    "pinyin": "mén tíng ruò shì",
+    "meaning": "比喻上門來的人很多。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "上",
+        "bopomofo": "ㄕㄤˋ"
+      },
+      {
+        "char": "門",
+        "bopomofo": "ㄇㄣˊ"
+      },
+      {
+        "char": "來",
+        "bopomofo": "ㄌㄞˊ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "人",
+        "bopomofo": "ㄖㄣˊ"
+      },
+      {
+        "char": "很",
+        "bopomofo": "ㄏㄣˇ"
+      },
+      {
+        "char": "多",
+        "bopomofo": "ㄉㄨㄛ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "the courtyard is as busy as a marketplace; crowded with visitors",
+    "memo": ""
+  },
+  {
+    "id": 76,
+    "name": "門可羅雀",
+    "bopomofo": "ㄇㄣˊ ㄎㄜˇ ㄌㄨㄛˊ ㄑㄩㄝˋ",
+    "pinyin": "mén kě luó què",
+    "meaning": "形容做官的人失勢後賓客稀少的景況。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "做",
+        "bopomofo": "ㄗㄨㄛˋ"
+      },
+      {
+        "char": "官",
+        "bopomofo": "ㄍㄨㄢ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "人",
+        "bopomofo": "ㄖㄣˊ"
+      },
+      {
+        "char": "失",
+        "bopomofo": "ㄕ"
+      },
+      {
+        "char": "勢",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "後",
+        "bopomofo": "ㄏㄡˋ"
+      },
+      {
+        "char": "賓",
+        "bopomofo": "ㄅㄧㄣ"
+      },
+      {
+        "char": "客",
+        "bopomofo": "ㄎㄜˋ"
+      },
+      {
+        "char": "稀",
+        "bopomofo": "ㄒㄧ"
+      },
+      {
+        "char": "少",
+        "bopomofo": "ㄕㄠˇ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "景",
+        "bopomofo": "ㄐㄧㄥˇ"
+      },
+      {
+        "char": "況",
+        "bopomofo": "ㄎㄨㄤˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "so deserted that sparrows could be caught at the door; desolate and deserted",
+    "memo": ""
+  },
+  {
+    "id": 4274,
+    "name": "夢寐以求",
+    "bopomofo": "ㄇㄥˋ ㄇㄟˋ ㄧˇ ㄑㄧㄡˊ",
+    "pinyin": "mèng mèi yǐ qiú",
+    "meaning": "形容願望強烈、迫切。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "願",
+        "bopomofo": "ㄩㄢˋ"
+      },
+      {
+        "char": "望",
+        "bopomofo": "ㄨㄤˋ"
+      },
+      {
+        "char": "強",
+        "bopomofo": "ㄑㄧㄤˊ"
+      },
+      {
+        "char": "烈",
+        "bopomofo": "ㄌㄧㄝˋ"
+      },
+      {
+        "char": "、",
+        "bopomofo": ""
+      },
+      {
+        "char": "迫",
+        "bopomofo": "ㄆㄛˋ"
+      },
+      {
+        "char": "切",
+        "bopomofo": "ㄑㄧㄝˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to long for even in one’s dreams; to yearn for day and night",
+    "memo": ""
+  },
+  {
+    "id": 736,
+    "name": "靡靡之音",
+    "bopomofo": "ㄇㄧˇ ㄇㄧˇ ㄓ ㄧㄣ",
+    "pinyin": "mǐ mǐ zhī yīn",
+    "meaning": "指頹廢淫蕩、足以使人喪志的音樂。",
+    "meaning_annotated": [
+      {
+        "char": "指",
+        "bopomofo": "ㄓˇ"
+      },
+      {
+        "char": "頹",
+        "bopomofo": "ㄊㄨㄟˊ"
+      },
+      {
+        "char": "廢",
+        "bopomofo": "ㄈㄟˋ"
+      },
+      {
+        "char": "淫",
+        "bopomofo": "ㄧㄣˊ"
+      },
+      {
+        "char": "蕩",
+        "bopomofo": "ㄉㄤˋ"
+      },
+      {
+        "char": "、",
+        "bopomofo": ""
+      },
+      {
+        "char": "足",
+        "bopomofo": "ㄗㄨˊ"
+      },
+      {
+        "char": "以",
+        "bopomofo": "ㄧˇ"
+      },
+      {
+        "char": "使",
+        "bopomofo": "ㄕˇ"
+      },
+      {
+        "char": "人",
+        "bopomofo": "ㄖㄣˊ"
+      },
+      {
+        "char": "喪",
+        "bopomofo": "ㄙㄤˋ"
+      },
+      {
+        "char": "志",
+        "bopomofo": "ㄓˋ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "音",
+        "bopomofo": "ㄧㄣ"
+      },
+      {
+        "char": "樂",
+        "bopomofo": "ㄌㄜˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "decadent and degenerate music; songs that sap people’s will",
+    "memo": ""
+  },
+  {
+    "id": 335,
+    "name": "面面相覷",
+    "bopomofo": "ㄇㄧㄢˋ ㄇㄧㄢˋ ㄒㄧㄤ ㄑㄩˋ",
+    "pinyin": "miàn miàn xiāng qù",
+    "meaning": "形容驚懼、詫異而不知所措的樣子。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "驚",
+        "bopomofo": "ㄐㄧㄥ"
+      },
+      {
+        "char": "懼",
+        "bopomofo": "ㄐㄩˋ"
+      },
+      {
+        "char": "、",
+        "bopomofo": ""
+      },
+      {
+        "char": "詫",
+        "bopomofo": "ㄔㄚˋ"
+      },
+      {
+        "char": "異",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "而",
+        "bopomofo": "ㄦˊ"
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "知",
+        "bopomofo": "ㄓ"
+      },
+      {
+        "char": "所",
+        "bopomofo": "ㄙㄨㄛˇ"
+      },
+      {
+        "char": "措",
+        "bopomofo": "ㄘㄨㄛˋ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "樣",
+        "bopomofo": "ㄧㄤˋ"
+      },
+      {
+        "char": "子",
+        "bopomofo": "ㄗ˙"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to look at each other in dismay; to stare at one another not knowing what to do",
+    "memo": ""
+  },
+  {
+    "id": 1187,
+    "name": "面紅耳赤",
+    "bopomofo": "ㄇㄧㄢˋ ㄏㄨㄥˊ ㄦˇ ㄔˋ",
+    "pinyin": "miàn hóng ěr chì",
+    "meaning": "形容人因緊張、焦急、害羞等而滿臉發紅的樣子。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "人",
+        "bopomofo": "ㄖㄣˊ"
+      },
+      {
+        "char": "因",
+        "bopomofo": "ㄧㄣ"
+      },
+      {
+        "char": "緊",
+        "bopomofo": "ㄐㄧㄣˇ"
+      },
+      {
+        "char": "張",
+        "bopomofo": "ㄓㄤ"
+      },
+      {
+        "char": "、",
+        "bopomofo": ""
+      },
+      {
+        "char": "焦",
+        "bopomofo": "ㄐㄧㄠ"
+      },
+      {
+        "char": "急",
+        "bopomofo": "ㄐㄧˊ"
+      },
+      {
+        "char": "、",
+        "bopomofo": ""
+      },
+      {
+        "char": "害",
+        "bopomofo": "ㄏㄞˋ"
+      },
+      {
+        "char": "羞",
+        "bopomofo": "ㄒㄧㄡ"
+      },
+      {
+        "char": "等",
+        "bopomofo": "ㄉㄥˇ"
+      },
+      {
+        "char": "而",
+        "bopomofo": "ㄦˊ"
+      },
+      {
+        "char": "滿",
+        "bopomofo": "ㄇㄢˇ"
+      },
+      {
+        "char": "臉",
+        "bopomofo": "ㄌㄧㄢˇ"
+      },
+      {
+        "char": "發",
+        "bopomofo": "ㄈㄚ"
+      },
+      {
+        "char": "紅",
+        "bopomofo": "ㄏㄨㄥˊ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "樣",
+        "bopomofo": "ㄧㄤˋ"
+      },
+      {
+        "char": "子",
+        "bopomofo": "ㄗ˙"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "flush with embarrassment or anger; face burning red",
+    "memo": ""
+  },
+  {
+    "id": 193,
+    "name": "名不虛傳",
+    "bopomofo": "ㄇㄧㄥˊ ㄅㄨˋ ㄒㄩ ㄔㄨㄢˊ",
+    "pinyin": "míng bù xū chuán",
+    "meaning": "名聲與實際相符，而非徒有虛名。褒義。",
+    "meaning_annotated": [
+      {
+        "char": "名",
+        "bopomofo": "ㄇㄧㄥˊ"
+      },
+      {
+        "char": "聲",
+        "bopomofo": "ㄕㄥ"
+      },
+      {
+        "char": "與",
+        "bopomofo": "ㄩˇ"
+      },
+      {
+        "char": "實",
+        "bopomofo": "ㄕˊ"
+      },
+      {
+        "char": "際",
+        "bopomofo": "ㄐㄧˋ"
+      },
+      {
+        "char": "相",
+        "bopomofo": "ㄒㄧㄤ"
+      },
+      {
+        "char": "符",
+        "bopomofo": "ㄈㄨˊ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "而",
+        "bopomofo": "ㄦˊ"
+      },
+      {
+        "char": "非",
+        "bopomofo": "ㄈㄟ"
+      },
+      {
+        "char": "徒",
+        "bopomofo": "ㄊㄨˊ"
+      },
+      {
+        "char": "有",
+        "bopomofo": "ㄧㄡˇ"
+      },
+      {
+        "char": "虛",
+        "bopomofo": "ㄒㄩ"
+      },
+      {
+        "char": "名",
+        "bopomofo": "ㄇㄧㄥˊ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      },
+      {
+        "char": "褒",
+        "bopomofo": "ㄅㄠ"
+      },
+      {
+        "char": "義",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to have a well-deserved reputation; truly live up to one’s fame",
+    "memo": ""
+  },
+  {
+    "id": 496,
+    "name": "名副其實",
+    "bopomofo": "ㄇㄧㄥˊ ㄈㄨˋ ㄑㄧˊ ㄕˊ",
+    "pinyin": "míng fù qí shí",
+    "meaning": "名聲或名稱與實際相符合。",
+    "meaning_annotated": [
+      {
+        "char": "名",
+        "bopomofo": "ㄇㄧㄥˊ"
+      },
+      {
+        "char": "聲",
+        "bopomofo": "ㄕㄥ"
+      },
+      {
+        "char": "或",
+        "bopomofo": "ㄏㄨㄛˋ"
+      },
+      {
+        "char": "名",
+        "bopomofo": "ㄇㄧㄥˊ"
+      },
+      {
+        "char": "稱",
+        "bopomofo": "ㄔㄥ"
+      },
+      {
+        "char": "與",
+        "bopomofo": "ㄩˇ"
+      },
+      {
+        "char": "實",
+        "bopomofo": "ㄕˊ"
+      },
+      {
+        "char": "際",
+        "bopomofo": "ㄐㄧˋ"
+      },
+      {
+        "char": "相",
+        "bopomofo": "ㄒㄧㄤ"
+      },
+      {
+        "char": "符",
+        "bopomofo": "ㄈㄨˊ"
+      },
+      {
+        "char": "合",
+        "bopomofo": "ㄏㄜˊ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to be worthy of the name; the name matches the reality",
+    "memo": ""
+  },
+  {
+    "id": 670,
+    "name": "明知故犯",
+    "bopomofo": "ㄇㄧㄥˊ ㄓ ㄍㄨˋ ㄈㄢˋ",
+    "pinyin": "míng zhī gù fàn",
+    "meaning": "形容明明知道不對，卻故意去做。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "明",
+        "bopomofo": "ㄇㄧㄥˊ"
+      },
+      {
+        "char": "明",
+        "bopomofo": "ㄇㄧㄥˊ"
+      },
+      {
+        "char": "知",
+        "bopomofo": "ㄓ"
+      },
+      {
+        "char": "道",
+        "bopomofo": "ㄉㄠˋ"
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "對",
+        "bopomofo": "ㄉㄨㄟˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "卻",
+        "bopomofo": "ㄑㄩㄝˋ"
+      },
+      {
+        "char": "故",
+        "bopomofo": "ㄍㄨˋ"
+      },
+      {
+        "char": "意",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "去",
+        "bopomofo": "ㄑㄩˋ"
+      },
+      {
+        "char": "做",
+        "bopomofo": "ㄗㄨㄛˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to knowingly break the rules; to sin despite knowing better",
+    "memo": ""
+  },
+  {
+    "id": 109154,
+    "name": "目不轉睛",
+    "bopomofo": "ㄇㄨˋ ㄅㄨˋ ㄓㄨㄢˇ ㄐㄧㄥ",
+    "pinyin": "mù bù zhuǎn jīng",
+    "meaning": "形容凝神注視，注意力高度集中。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "凝",
+        "bopomofo": "ㄋㄧㄥˊ"
+      },
+      {
+        "char": "神",
+        "bopomofo": "ㄕㄣˊ"
+      },
+      {
+        "char": "注",
+        "bopomofo": "ㄓㄨˋ"
+      },
+      {
+        "char": "視",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "注",
+        "bopomofo": "ㄓㄨˋ"
+      },
+      {
+        "char": "意",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "力",
+        "bopomofo": "ㄌㄧˋ"
+      },
+      {
+        "char": "高",
+        "bopomofo": "ㄍㄠ"
+      },
+      {
+        "char": "度",
+        "bopomofo": "ㄉㄨˋ"
+      },
+      {
+        "char": "集",
+        "bopomofo": "ㄐㄧˊ"
+      },
+      {
+        "char": "中",
+        "bopomofo": "ㄓㄨㄥ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to gaze fixedly; to stare without blinking",
+    "memo": ""
+  },
+  {
+    "id": 1294,
+    "name": "目瞪口呆",
+    "bopomofo": "ㄇㄨˋ ㄉㄥˋ ㄎㄡˇ ㄉㄞ",
+    "pinyin": "mù dèng kǒu dāi",
+    "meaning": "形容受驚或受窘以致神情痴呆的樣子。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "受",
+        "bopomofo": "ㄕㄡˋ"
+      },
+      {
+        "char": "驚",
+        "bopomofo": "ㄐㄧㄥ"
+      },
+      {
+        "char": "或",
+        "bopomofo": "ㄏㄨㄛˋ"
+      },
+      {
+        "char": "受",
+        "bopomofo": "ㄕㄡˋ"
+      },
+      {
+        "char": "窘",
+        "bopomofo": "ㄐㄩㄥˇ"
+      },
+      {
+        "char": "以",
+        "bopomofo": "ㄧˇ"
+      },
+      {
+        "char": "致",
+        "bopomofo": "ㄓˋ"
+      },
+      {
+        "char": "神",
+        "bopomofo": "ㄕㄣˊ"
+      },
+      {
+        "char": "情",
+        "bopomofo": "ㄑㄧㄥˊ"
+      },
+      {
+        "char": "痴",
+        "bopomofo": "ㄔ"
+      },
+      {
+        "char": "呆",
+        "bopomofo": "ㄉㄞ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "樣",
+        "bopomofo": "ㄧㄤˋ"
+      },
+      {
+        "char": "子",
+        "bopomofo": "ㄗ˙"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to be dumbfounded; stare with eyes and mouth wide open",
+    "memo": ""
+  },
+  {
+    "id": 986,
+    "name": "目光如豆",
+    "bopomofo": "ㄇㄨˋ ㄍㄨㄤ ㄖㄨˊ ㄉㄡˋ",
+    "pinyin": "mù guāng rú dòu",
+    "meaning": "形容目光短淺，見識狹窄。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "目",
+        "bopomofo": "ㄇㄨˋ"
+      },
+      {
+        "char": "光",
+        "bopomofo": "ㄍㄨㄤ"
+      },
+      {
+        "char": "短",
+        "bopomofo": "ㄉㄨㄢˇ"
+      },
+      {
+        "char": "淺",
+        "bopomofo": "ㄑㄧㄢˇ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "見",
+        "bopomofo": "ㄐㄧㄢˋ"
+      },
+      {
+        "char": "識",
+        "bopomofo": "ㄕˊ"
+      },
+      {
+        "char": "狹",
+        "bopomofo": "ㄒㄧㄚˊ"
+      },
+      {
+        "char": "窄",
+        "bopomofo": "ㄓㄞˇ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to have a narrow outlook; short-sighted",
+    "memo": ""
+  },
+  {
+    "id": 984,
+    "name": "目光如炬",
+    "bopomofo": "ㄇㄨˋ ㄍㄨㄤ ㄖㄨˊ ㄐㄩˋ",
+    "pinyin": "mù guāng rú jù",
+    "meaning": "形容目光有神。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "目",
+        "bopomofo": "ㄇㄨˋ"
+      },
+      {
+        "char": "光",
+        "bopomofo": "ㄍㄨㄤ"
+      },
+      {
+        "char": "有",
+        "bopomofo": "ㄧㄡˇ"
+      },
+      {
+        "char": "神",
+        "bopomofo": "ㄕㄣˊ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "eyes like torches; to have piercing, keen eyes",
+    "memo": ""
+  },
+  {
+    "id": 1406,
+    "name": "奮不顧身",
+    "bopomofo": "ㄈㄣˋ ㄅㄨˋ ㄍㄨˋ ㄕㄣ （變） ㄈㄣˋ ㄅㄨˊ ㄍㄨˋ ㄕㄣ",
+    "pinyin": "fèn bù gù shēn （變） fèn bú gù shēn",
+    "meaning": "奮勇向前，不顧生死。",
+    "meaning_annotated": [
+      {
+        "char": "奮",
+        "bopomofo": "ㄈㄣˋ"
+      },
+      {
+        "char": "勇",
+        "bopomofo": "ㄩㄥˇ"
+      },
+      {
+        "char": "向",
+        "bopomofo": "ㄒㄧㄤˋ"
+      },
+      {
+        "char": "前",
+        "bopomofo": "ㄑㄧㄢˊ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "顧",
+        "bopomofo": "ㄍㄨˋ"
+      },
+      {
+        "char": "生",
+        "bopomofo": "ㄕㄥ"
+      },
+      {
+        "char": "死",
+        "bopomofo": "ㄙˇ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to charge ahead regardless of one’s own safety; to risk life and limb",
+    "memo": ""
+  },
+  {
+    "id": 1936,
+    "name": "防患未然",
+    "bopomofo": "ㄈㄤˊ ㄏㄨㄢˋ ㄨㄟˋ ㄖㄢˊ",
+    "pinyin": "fáng huàn wèi rán",
+    "meaning": "比喻趁禍患還未發生之前就加以防備。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "趁",
+        "bopomofo": "ㄔㄣˋ"
+      },
+      {
+        "char": "禍",
+        "bopomofo": "ㄏㄨㄛˋ"
+      },
+      {
+        "char": "患",
+        "bopomofo": "ㄏㄨㄢˋ"
+      },
+      {
+        "char": "還",
+        "bopomofo": "ㄏㄞˊ"
+      },
+      {
+        "char": "未",
+        "bopomofo": "ㄨㄟˋ"
+      },
+      {
+        "char": "發",
+        "bopomofo": "ㄈㄚ"
+      },
+      {
+        "char": "生",
+        "bopomofo": "ㄕㄥ"
+      },
+      {
+        "char": "之",
+        "bopomofo": "ㄓ"
+      },
+      {
+        "char": "前",
+        "bopomofo": "ㄑㄧㄢˊ"
+      },
+      {
+        "char": "就",
+        "bopomofo": "ㄐㄧㄡˋ"
+      },
+      {
+        "char": "加",
+        "bopomofo": "ㄐㄧㄚ"
+      },
+      {
+        "char": "以",
+        "bopomofo": "ㄧˇ"
+      },
+      {
+        "char": "防",
+        "bopomofo": "ㄈㄤˊ"
+      },
+      {
+        "char": "備",
+        "bopomofo": "ㄅㄟˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to prevent trouble before it happens; to nip trouble in the bud",
+    "memo": ""
+  },
+  {
+    "id": 95,
+    "name": "風聲鶴唳",
+    "bopomofo": "ㄈㄥ ㄕㄥ ㄏㄜˋ ㄌㄧˋ",
+    "pinyin": "fēng shēng hè lì",
+    "meaning": "形容驚慌疑懼，自相侵擾。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "驚",
+        "bopomofo": "ㄐㄧㄥ"
+      },
+      {
+        "char": "慌",
+        "bopomofo": "ㄏㄨㄤ"
+      },
+      {
+        "char": "疑",
+        "bopomofo": "ㄧˊ"
+      },
+      {
+        "char": "懼",
+        "bopomofo": "ㄐㄩˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "自",
+        "bopomofo": "ㄗˋ"
+      },
+      {
+        "char": "相",
+        "bopomofo": "ㄒㄧㄤ"
+      },
+      {
+        "char": "侵",
+        "bopomofo": "ㄑㄧㄣ"
+      },
+      {
+        "char": "擾",
+        "bopomofo": "ㄖㄠˇ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "panic at the slightest sound; be jittery and nervous",
+    "memo": ""
+  },
+  {
+    "id": 360,
+    "name": "赴湯蹈火",
+    "bopomofo": "ㄈㄨˋ ㄊㄤ ㄉㄠˋ ㄏㄨㄛˇ",
+    "pinyin": "fù tāng dào huǒ",
+    "meaning": "比喻奮不顧身，不避艱險。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "奮",
+        "bopomofo": "ㄈㄣˋ"
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "顧",
+        "bopomofo": "ㄍㄨˋ"
+      },
+      {
+        "char": "身",
+        "bopomofo": "ㄕㄣ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "避",
+        "bopomofo": "ㄅㄧˋ"
+      },
+      {
+        "char": "艱",
+        "bopomofo": "ㄐㄧㄢ"
+      },
+      {
+        "char": "險",
+        "bopomofo": "ㄒㄧㄢˇ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to go through fire and water; to risk life and limb",
+    "memo": ""
+  },
+  {
+    "id": 413,
+    "name": "覆水難收",
+    "bopomofo": "ㄈㄨˋ ㄕㄨㄟˇ ㄋㄢˊ ㄕㄡ",
+    "pinyin": "fù shuǐ nán shōu",
+    "meaning": "比喻離異的夫妻很難再復合。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "離",
+        "bopomofo": "ㄌㄧˊ"
+      },
+      {
+        "char": "異",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "夫",
+        "bopomofo": "ㄈㄨ"
+      },
+      {
+        "char": "妻",
+        "bopomofo": "ㄑㄧ"
+      },
+      {
+        "char": "很",
+        "bopomofo": "ㄏㄣˇ"
+      },
+      {
+        "char": "難",
+        "bopomofo": "ㄋㄢˊ"
+      },
+      {
+        "char": "再",
+        "bopomofo": "ㄗㄞˋ"
+      },
+      {
+        "char": "復",
+        "bopomofo": "ㄈㄨˋ"
+      },
+      {
+        "char": "合",
+        "bopomofo": "ㄏㄜˊ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "spilt water cannot be gathered up; what is done cannot be undone",
+    "memo": ""
+  },
+  {
+    "id": 55,
+    "name": "打草驚蛇",
+    "bopomofo": "ㄉㄚˇ ㄘㄠˇ ㄐㄧㄥ ㄕㄜˊ",
+    "pinyin": "dǎ cǎo jīng shé",
+    "meaning": "擊打草叢以嚇走蛇。",
+    "meaning_annotated": [
+      {
+        "char": "擊",
+        "bopomofo": "ㄐㄧ"
+      },
+      {
+        "char": "打",
+        "bopomofo": "ㄉㄚˇ"
+      },
+      {
+        "char": "草",
+        "bopomofo": "ㄘㄠˇ"
+      },
+      {
+        "char": "叢",
+        "bopomofo": "ㄘㄨㄥˊ"
+      },
+      {
+        "char": "以",
+        "bopomofo": "ㄧˇ"
+      },
+      {
+        "char": "嚇",
+        "bopomofo": "ㄒㄧㄚˋ"
+      },
+      {
+        "char": "走",
+        "bopomofo": "ㄗㄡˇ"
+      },
+      {
+        "char": "蛇",
+        "bopomofo": "ㄕㄜˊ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to beat the grass and startle the snake; to alert the enemy by acting rashly",
+    "memo": ""
+  },
+  {
+    "id": 962,
+    "name": "大名鼎鼎",
+    "bopomofo": "ㄉㄚˋ ㄇㄧㄥˊ ㄉㄧㄥˇ ㄉㄧㄥˇ",
+    "pinyin": "dà míng dǐng dǐng",
+    "meaning": "形容人的名氣聲望很大。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "人",
+        "bopomofo": "ㄖㄣˊ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "名",
+        "bopomofo": "ㄇㄧㄥˊ"
+      },
+      {
+        "char": "氣",
+        "bopomofo": "ㄑㄧˋ"
+      },
+      {
+        "char": "聲",
+        "bopomofo": "ㄕㄥ"
+      },
+      {
+        "char": "望",
+        "bopomofo": "ㄨㄤˋ"
+      },
+      {
+        "char": "很",
+        "bopomofo": "ㄏㄣˇ"
+      },
+      {
+        "char": "大",
+        "bopomofo": "ㄉㄚˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "famous and well-known; renowned and illustrious",
+    "memo": ""
+  },
+  {
+    "id": 1083,
+    "name": "大同小異",
+    "bopomofo": "ㄉㄚˋ ㄊㄨㄥˊ ㄒㄧㄠˇ ㄧˋ",
+    "pinyin": "dà tóng xiǎo yì",
+    "meaning": "形容事物略有差異，但大體相同。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "物",
+        "bopomofo": "ㄨˋ"
+      },
+      {
+        "char": "略",
+        "bopomofo": "ㄌㄩㄝˋ"
+      },
+      {
+        "char": "有",
+        "bopomofo": "ㄧㄡˇ"
+      },
+      {
+        "char": "差",
+        "bopomofo": "ㄔㄚˋ"
+      },
+      {
+        "char": "異",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "但",
+        "bopomofo": "ㄉㄢˋ"
+      },
+      {
+        "char": "大",
+        "bopomofo": "ㄉㄚˋ"
+      },
+      {
+        "char": "體",
+        "bopomofo": "ㄊㄧˇ"
+      },
+      {
+        "char": "相",
+        "bopomofo": "ㄒㄧㄤ"
+      },
+      {
+        "char": "同",
+        "bopomofo": "ㄊㄨㄥˊ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "more or less the same; similar with minor differences",
+    "memo": ""
+  },
+  {
+    "id": 861,
+    "name": "大驚小怪",
+    "bopomofo": "ㄉㄚˋ ㄐㄧㄥ ㄒㄧㄠˇ ㄍㄨㄞˋ",
+    "pinyin": "dà jīng xiǎo guài",
+    "meaning": "形容為一些不足為奇的小事而過分聲張、驚怪。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "為",
+        "bopomofo": "ㄨㄟˋ"
+      },
+      {
+        "char": "一",
+        "bopomofo": "ㄧ"
+      },
+      {
+        "char": "些",
+        "bopomofo": "ㄒㄧㄝ"
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "足",
+        "bopomofo": "ㄗㄨˊ"
+      },
+      {
+        "char": "為",
+        "bopomofo": "ㄨㄟˋ"
+      },
+      {
+        "char": "奇",
+        "bopomofo": "ㄑㄧˊ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "小",
+        "bopomofo": "ㄒㄧㄠˇ"
+      },
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "而",
+        "bopomofo": "ㄦˊ"
+      },
+      {
+        "char": "過",
+        "bopomofo": "ㄍㄨㄛˋ"
+      },
+      {
+        "char": "分",
+        "bopomofo": "ㄈㄣ"
+      },
+      {
+        "char": "聲",
+        "bopomofo": "ㄕㄥ"
+      },
+      {
+        "char": "張",
+        "bopomofo": "ㄓㄤ"
+      },
+      {
+        "char": "、",
+        "bopomofo": ""
+      },
+      {
+        "char": "驚",
+        "bopomofo": "ㄐㄧㄥ"
+      },
+      {
+        "char": "怪",
+        "bopomofo": "ㄍㄨㄞˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to make a fuss about nothing; to be surprised at trifles",
+    "memo": ""
+  },
+  {
+    "id": 156,
+    "name": "大器晚成",
+    "bopomofo": "ㄉㄚˋ ㄑㄧˋ ㄨㄢˇ ㄔㄥˊ",
+    "pinyin": "dà qì wǎn chéng",
+    "meaning": "比喻卓越的人才往往成就較晚。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "卓",
+        "bopomofo": "ㄓㄨㄛˊ"
+      },
+      {
+        "char": "越",
+        "bopomofo": "ㄩㄝˋ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "人",
+        "bopomofo": "ㄖㄣˊ"
+      },
+      {
+        "char": "才",
+        "bopomofo": "ㄘㄞˊ"
+      },
+      {
+        "char": "往",
+        "bopomofo": "ㄨㄤˇ"
+      },
+      {
+        "char": "往",
+        "bopomofo": "ㄨㄤˇ"
+      },
+      {
+        "char": "成",
+        "bopomofo": "ㄔㄥˊ"
+      },
+      {
+        "char": "就",
+        "bopomofo": "ㄐㄧㄡˋ"
+      },
+      {
+        "char": "較",
+        "bopomofo": "ㄐㄧㄠˋ"
+      },
+      {
+        "char": "晚",
+        "bopomofo": "ㄨㄢˇ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "great talents mature late; late bloomer",
+    "memo": ""
+  },
+  {
+    "id": 971,
+    "name": "大智若愚",
+    "bopomofo": "ㄉㄚˋ ㄓˋ ㄖㄨㄛˋ ㄩˊ",
+    "pinyin": "dà zhì ruò yú",
+    "meaning": "表示具有極高智慧的人，往往表面上看起來似乎愚笨。",
+    "meaning_annotated": [
+      {
+        "char": "表",
+        "bopomofo": "ㄅㄧㄠˇ"
+      },
+      {
+        "char": "示",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "具",
+        "bopomofo": "ㄐㄩˋ"
+      },
+      {
+        "char": "有",
+        "bopomofo": "ㄧㄡˇ"
+      },
+      {
+        "char": "極",
+        "bopomofo": "ㄐㄧˊ"
+      },
+      {
+        "char": "高",
+        "bopomofo": "ㄍㄠ"
+      },
+      {
+        "char": "智",
+        "bopomofo": "ㄓˋ"
+      },
+      {
+        "char": "慧",
+        "bopomofo": "ㄏㄨㄟˋ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "人",
+        "bopomofo": "ㄖㄣˊ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "往",
+        "bopomofo": "ㄨㄤˇ"
+      },
+      {
+        "char": "往",
+        "bopomofo": "ㄨㄤˇ"
+      },
+      {
+        "char": "表",
+        "bopomofo": "ㄅㄧㄠˇ"
+      },
+      {
+        "char": "面",
+        "bopomofo": "ㄇㄧㄢˋ"
+      },
+      {
+        "char": "上",
+        "bopomofo": "ㄕㄤˋ"
+      },
+      {
+        "char": "看",
+        "bopomofo": "ㄎㄢˋ"
+      },
+      {
+        "char": "起",
+        "bopomofo": "ㄑㄧˇ"
+      },
+      {
+        "char": "來",
+        "bopomofo": "ㄌㄞˊ"
+      },
+      {
+        "char": "似",
+        "bopomofo": "ㄙˋ"
+      },
+      {
+        "char": "乎",
+        "bopomofo": "ㄏㄨ"
+      },
+      {
+        "char": "愚",
+        "bopomofo": "ㄩˊ"
+      },
+      {
+        "char": "笨",
+        "bopomofo": "ㄅㄣˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "great wisdom appears like foolishness; to feign stupidity despite great wisdom",
+    "memo": ""
+  },
+  {
+    "id": 915,
+    "name": "得不償失",
+    "bopomofo": "ㄉㄜˊ ㄅㄨˋ ㄔㄤˊ ㄕ",
+    "pinyin": "dé bù cháng shī",
+    "meaning": "表示所得不足以抵補所失。",
+    "meaning_annotated": [
+      {
+        "char": "表",
+        "bopomofo": "ㄅㄧㄠˇ"
+      },
+      {
+        "char": "示",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "所",
+        "bopomofo": "ㄙㄨㄛˇ"
+      },
+      {
+        "char": "得",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "足",
+        "bopomofo": "ㄗㄨˊ"
+      },
+      {
+        "char": "以",
+        "bopomofo": "ㄧˇ"
+      },
+      {
+        "char": "抵",
+        "bopomofo": "ㄉㄧˇ"
+      },
+      {
+        "char": "補",
+        "bopomofo": "ㄅㄨˇ"
+      },
+      {
+        "char": "所",
+        "bopomofo": "ㄙㄨㄛˇ"
+      },
+      {
+        "char": "失",
+        "bopomofo": "ㄕ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "the loss outweighs the gain; not worth the cost",
+    "memo": ""
+  },
+  {
+    "id": 118,
+    "name": "得心應手",
+    "bopomofo": "ㄉㄜˊ ㄒㄧㄣ ㄧㄥˋ ㄕㄡˇ",
+    "pinyin": "dé xīn yìng shǒu",
+    "meaning": "比喻技藝熟練，運用自如。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "技",
+        "bopomofo": "ㄐㄧˋ"
+      },
+      {
+        "char": "藝",
+        "bopomofo": "ㄧˋ"
+      },
+      {
+        "char": "熟",
+        "bopomofo": "ㄕㄨˊ"
+      },
+      {
+        "char": "練",
+        "bopomofo": "ㄌㄧㄢˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "運",
+        "bopomofo": "ㄩㄣˋ"
+      },
+      {
+        "char": "用",
+        "bopomofo": "ㄩㄥˋ"
+      },
+      {
+        "char": "自",
+        "bopomofo": "ㄗˋ"
+      },
+      {
+        "char": "如",
+        "bopomofo": "ㄖㄨˊ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to handle something with ease; to do something with skill and ease",
+    "memo": ""
+  },
+  {
+    "id": 458,
+    "name": "得寸進尺",
+    "bopomofo": "ㄉㄜˊ ㄘㄨㄣˋ ㄐㄧㄣˋ ㄔˇ",
+    "pinyin": "dé cùn jìn chǐ",
+    "meaning": "比喻貪得無厭。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "貪",
+        "bopomofo": "ㄊㄢ"
+      },
+      {
+        "char": "得",
+        "bopomofo": "ㄉㄜˊ"
+      },
+      {
+        "char": "無",
+        "bopomofo": "ㄨˊ"
+      },
+      {
+        "char": "厭",
+        "bopomofo": "ㄧㄢˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to give him an inch and he’ll take a mile; insatiable in one’s demands",
+    "memo": ""
+  },
+  {
+    "id": 477,
+    "name": "當仁不讓",
+    "bopomofo": "ㄉㄤ ㄖㄣˊ ㄅㄨˋ ㄖㄤˋ （變） ㄉㄤ ㄖㄣˊ ㄅㄨˊ ㄖㄤˋ",
+    "pinyin": "dāng rén bù ràng （變） dāng rén bú ràng",
+    "meaning": "遇到應該做的事，主動承擔起來而不推辭。",
+    "meaning_annotated": [
+      {
+        "char": "遇",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "到",
+        "bopomofo": "ㄉㄠˋ"
+      },
+      {
+        "char": "應",
+        "bopomofo": "ㄧㄥ"
+      },
+      {
+        "char": "該",
+        "bopomofo": "ㄍㄞ"
+      },
+      {
+        "char": "做",
+        "bopomofo": "ㄗㄨㄛˋ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "主",
+        "bopomofo": "ㄓㄨˇ"
+      },
+      {
+        "char": "動",
+        "bopomofo": "ㄉㄨㄥˋ"
+      },
+      {
+        "char": "承",
+        "bopomofo": "ㄔㄥˊ"
+      },
+      {
+        "char": "擔",
+        "bopomofo": "ㄉㄢ"
+      },
+      {
+        "char": "起",
+        "bopomofo": "ㄑㄧˇ"
+      },
+      {
+        "char": "來",
+        "bopomofo": "ㄌㄞˊ"
+      },
+      {
+        "char": "而",
+        "bopomofo": "ㄦˊ"
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "推",
+        "bopomofo": "ㄊㄨㄟ"
+      },
+      {
+        "char": "辭",
+        "bopomofo": "ㄘˊ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "not to shirk one’s duty; to step forward where duty calls",
+    "memo": ""
+  },
+  {
+    "id": 489,
+    "name": "雕蟲小技",
+    "bopomofo": "ㄉㄧㄠ ㄔㄨㄥˊ ㄒㄧㄠˇ ㄐㄧˋ",
+    "pinyin": "diāo chóng xiǎo jì",
+    "meaning": "比喻微不足道的技能。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "微",
+        "bopomofo": "ㄨㄟ"
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "足",
+        "bopomofo": "ㄗㄨˊ"
+      },
+      {
+        "char": "道",
+        "bopomofo": "ㄉㄠˋ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "技",
+        "bopomofo": "ㄐㄧˋ"
+      },
+      {
+        "char": "能",
+        "bopomofo": "ㄋㄥˊ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "a trifling skill; a minor accomplishment",
+    "memo": ""
+  },
+  {
+    "id": 1302,
+    "name": "調虎離山",
+    "bopomofo": "ㄉㄧㄠˋ ㄏㄨˇ ㄌㄧˊ ㄕㄢ",
+    "pinyin": "diào hǔ lí shān",
+    "meaning": "比喻用計誘使對方離開他的據點，以便趁機行事，達成目的。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "用",
+        "bopomofo": "ㄩㄥˋ"
+      },
+      {
+        "char": "計",
+        "bopomofo": "ㄐㄧˋ"
+      },
+      {
+        "char": "誘",
+        "bopomofo": "ㄧㄡˋ"
+      },
+      {
+        "char": "使",
+        "bopomofo": "ㄕˇ"
+      },
+      {
+        "char": "對",
+        "bopomofo": "ㄉㄨㄟˋ"
+      },
+      {
+        "char": "方",
+        "bopomofo": "ㄈㄤ"
+      },
+      {
+        "char": "離",
+        "bopomofo": "ㄌㄧˊ"
+      },
+      {
+        "char": "開",
+        "bopomofo": "ㄎㄞ"
+      },
+      {
+        "char": "他",
+        "bopomofo": "ㄊㄚ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "據",
+        "bopomofo": "ㄐㄩˋ"
+      },
+      {
+        "char": "點",
+        "bopomofo": "ㄉㄧㄢˇ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "以",
+        "bopomofo": "ㄧˇ"
+      },
+      {
+        "char": "便",
+        "bopomofo": "ㄅㄧㄢˋ"
+      },
+      {
+        "char": "趁",
+        "bopomofo": "ㄔㄣˋ"
+      },
+      {
+        "char": "機",
+        "bopomofo": "ㄐㄧ"
+      },
+      {
+        "char": "行",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "達",
+        "bopomofo": "ㄉㄚˊ"
+      },
+      {
+        "char": "成",
+        "bopomofo": "ㄔㄥˊ"
+      },
+      {
+        "char": "目",
+        "bopomofo": "ㄇㄨˋ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄧˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to lure the tiger out of the mountains; to lure an opponent away from his stronghold",
+    "memo": ""
+  },
+  {
+    "id": 47,
+    "name": "對牛彈琴",
+    "bopomofo": "ㄉㄨㄟˋ ㄋㄧㄡˊ ㄊㄢˊ ㄑㄧㄣˊ",
+    "pinyin": "duì niú tán qín",
+    "meaning": "比喻講話、做事不看對象。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "講",
+        "bopomofo": "ㄐㄧㄤˇ"
+      },
+      {
+        "char": "話",
+        "bopomofo": "ㄏㄨㄚˋ"
+      },
+      {
+        "char": "、",
+        "bopomofo": ""
+      },
+      {
+        "char": "做",
+        "bopomofo": "ㄗㄨㄛˋ"
+      },
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "看",
+        "bopomofo": "ㄎㄢˋ"
+      },
+      {
+        "char": "對",
+        "bopomofo": "ㄉㄨㄟˋ"
+      },
+      {
+        "char": "象",
+        "bopomofo": "ㄒㄧㄤˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to play the lute to a cow; to address the wrong audience",
+    "memo": ""
+  },
+  {
+    "id": 1148,
+    "name": "滔滔不絕",
+    "bopomofo": "ㄊㄠ ㄊㄠ ㄅㄨˋ ㄐㄩㄝˊ",
+    "pinyin": "tāo tāo bù jué",
+    "meaning": "水勢滾滾，連續不斷。",
+    "meaning_annotated": [
+      {
+        "char": "水",
+        "bopomofo": "ㄕㄨㄟˇ"
+      },
+      {
+        "char": "勢",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "滾",
+        "bopomofo": "ㄍㄨㄣˇ"
+      },
+      {
+        "char": "滾",
+        "bopomofo": "ㄍㄨㄣˇ"
+      },
+      {
+        "char": "，",
+        "bopomofo": ""
+      },
+      {
+        "char": "連",
+        "bopomofo": "ㄌㄧㄢˊ"
+      },
+      {
+        "char": "續",
+        "bopomofo": "ㄒㄩˋ"
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "斷",
+        "bopomofo": "ㄉㄨㄢˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to pour out words in a steady flow; talk on and on",
+    "memo": ""
+  },
+  {
+    "id": 899,
+    "name": "逃之夭夭",
+    "bopomofo": "ㄊㄠˊ ㄓ ㄧㄠ ㄧㄠ",
+    "pinyin": "táo zhī yāo yāo",
+    "meaning": "形容逃跑得無影無蹤。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "逃",
+        "bopomofo": "ㄊㄠˊ"
+      },
+      {
+        "char": "跑",
+        "bopomofo": "ㄆㄠˇ"
+      },
+      {
+        "char": "得",
+        "bopomofo": "ㄉㄜˊ"
+      },
+      {
+        "char": "無",
+        "bopomofo": "ㄨˊ"
+      },
+      {
+        "char": "影",
+        "bopomofo": "ㄧㄥˇ"
+      },
+      {
+        "char": "無",
+        "bopomofo": "ㄨˊ"
+      },
+      {
+        "char": "蹤",
+        "bopomofo": "ㄗㄨㄥ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to flee without a trace; to make one’s getaway",
+    "memo": ""
+  },
+  {
+    "id": 416,
+    "name": "偷天換日",
+    "bopomofo": "ㄊㄡ ㄊㄧㄢ ㄏㄨㄢˋ ㄖˋ",
+    "pinyin": "tōu tiān huàn rì",
+    "meaning": "比喻騙局之大與技巧之妙。",
+    "meaning_annotated": [
+      {
+        "char": "比",
+        "bopomofo": "ㄅㄧˇ"
+      },
+      {
+        "char": "喻",
+        "bopomofo": "ㄩˋ"
+      },
+      {
+        "char": "騙",
+        "bopomofo": "ㄆㄧㄢˋ"
+      },
+      {
+        "char": "局",
+        "bopomofo": "ㄐㄩˊ"
+      },
+      {
+        "char": "之",
+        "bopomofo": "ㄓ"
+      },
+      {
+        "char": "大",
+        "bopomofo": "ㄉㄚˋ"
+      },
+      {
+        "char": "與",
+        "bopomofo": "ㄩˇ"
+      },
+      {
+        "char": "技",
+        "bopomofo": "ㄐㄧˋ"
+      },
+      {
+        "char": "巧",
+        "bopomofo": "ㄑㄧㄠˇ"
+      },
+      {
+        "char": "之",
+        "bopomofo": "ㄓ"
+      },
+      {
+        "char": "妙",
+        "bopomofo": "ㄇㄧㄠˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to steal the sky and replace the sun; a huge and audacious fraud",
+    "memo": ""
+  },
+  {
+    "id": 374,
+    "name": "曇花一現",
+    "bopomofo": "ㄊㄢˊ ㄏㄨㄚ ㄧ ㄒㄧㄢˋ （變） ㄊㄢˊ ㄏㄨㄚ ㄧˊ ㄒㄧㄢˋ",
+    "pinyin": "tán huā yī xiàn （變） tán huā yí xiàn",
+    "meaning": "人或事物一出現便迅速消失。",
+    "meaning_annotated": [
+      {
+        "char": "人",
+        "bopomofo": "ㄖㄣˊ"
+      },
+      {
+        "char": "或",
+        "bopomofo": "ㄏㄨㄛˋ"
+      },
+      {
+        "char": "事",
+        "bopomofo": "ㄕˋ"
+      },
+      {
+        "char": "物",
+        "bopomofo": "ㄨˋ"
+      },
+      {
+        "char": "一",
+        "bopomofo": "ㄧ"
+      },
+      {
+        "char": "出",
+        "bopomofo": "ㄔㄨ"
+      },
+      {
+        "char": "現",
+        "bopomofo": "ㄒㄧㄢˋ"
+      },
+      {
+        "char": "便",
+        "bopomofo": "ㄅㄧㄢˋ"
+      },
+      {
+        "char": "迅",
+        "bopomofo": "ㄒㄩㄣˋ"
+      },
+      {
+        "char": "速",
+        "bopomofo": "ㄙㄨˋ"
+      },
+      {
+        "char": "消",
+        "bopomofo": "ㄒㄧㄠ"
+      },
+      {
+        "char": "失",
+        "bopomofo": "ㄕ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "to flash by like a shooting star; to be short-lived and fleeting",
+    "memo": ""
+  },
+  {
+    "id": 1372,
+    "name": "鐵石心腸",
+    "bopomofo": "ㄊㄧㄝˇ ㄕˊ ㄒㄧㄣ ㄔㄤˊ",
+    "pinyin": "tiě shí xīn cháng",
+    "meaning": "形容人剛強而不為感情所動的秉性。",
+    "meaning_annotated": [
+      {
+        "char": "形",
+        "bopomofo": "ㄒㄧㄥˊ"
+      },
+      {
+        "char": "容",
+        "bopomofo": "ㄖㄨㄥˊ"
+      },
+      {
+        "char": "人",
+        "bopomofo": "ㄖㄣˊ"
+      },
+      {
+        "char": "剛",
+        "bopomofo": "ㄍㄤ"
+      },
+      {
+        "char": "強",
+        "bopomofo": "ㄑㄧㄤˊ"
+      },
+      {
+        "char": "而",
+        "bopomofo": "ㄦˊ"
+      },
+      {
+        "char": "不",
+        "bopomofo": "ㄅㄨˋ"
+      },
+      {
+        "char": "為",
+        "bopomofo": "ㄨㄟˋ"
+      },
+      {
+        "char": "感",
+        "bopomofo": "ㄍㄢˇ"
+      },
+      {
+        "char": "情",
+        "bopomofo": "ㄑㄧㄥˊ"
+      },
+      {
+        "char": "所",
+        "bopomofo": "ㄙㄨㄛˇ"
+      },
+      {
+        "char": "動",
+        "bopomofo": "ㄉㄨㄥˋ"
+      },
+      {
+        "char": "的",
+        "bopomofo": "ㄉㄜ˙"
+      },
+      {
+        "char": "秉",
+        "bopomofo": "ㄅㄧㄥˇ"
+      },
+      {
+        "char": "性",
+        "bopomofo": "ㄒㄧㄥˋ"
+      },
+      {
+        "char": "。",
+        "bopomofo": ""
+      }
+    ],
+    "english": "a heart of iron and stone; be hard-hearted and unfeeling",
+    "memo": ""
+  }
+]

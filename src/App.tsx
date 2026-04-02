@@ -1,13 +1,13 @@
-import React, { useState, useEffect, useRef } from 'react';
-import axios from 'axios';
-import { Mic, Play, Speaker, Star, Volume2, Trophy } from 'lucide-react';
+import { useState, useEffect, useRef } from 'react';
+import { Filesystem, Directory } from '@capacitor/filesystem';
+import { Mic, Play, Speaker, Star, Volume2 } from 'lucide-react';
 
 interface AnnotatedChar {
   char: string;
   bopomofo: string;
 }
 
-interface Idiom {
+interface IdiomData {
   id: number;
   name: string;
   bopomofo: string;
@@ -16,6 +16,9 @@ interface Idiom {
   meaning_annotated: AnnotatedChar[];
   english: string;
   memo: string;
+}
+
+interface Idiom extends IdiomData {
   has_recording: boolean;
 }
 
@@ -46,7 +49,20 @@ function RubyText({ annotated, onClick }: { annotated: AnnotatedChar[]; onClick:
   );
 }
 
-const API_BASE = "";
+const RECORDINGS_KEY = 'recorded_idioms';
+
+function getRecordedSet(): Set<string> {
+  try {
+    const stored = localStorage.getItem(RECORDINGS_KEY);
+    return new Set(stored ? JSON.parse(stored) : []);
+  } catch {
+    return new Set();
+  }
+}
+
+function saveRecordedSet(set: Set<string>) {
+  localStorage.setItem(RECORDINGS_KEY, JSON.stringify([...set]));
+}
 
 function App() {
   const [idioms, setIdioms] = useState<Idiom[]>([]);
@@ -55,24 +71,34 @@ function App() {
   const audioChunksRef = useRef<Blob[]>([]);
 
   useEffect(() => {
-    fetchIdioms();
+    loadIdioms();
   }, []);
 
-  const fetchIdioms = async () => {
+  const loadIdioms = async () => {
     try {
-      const response = await axios.get(`${API_BASE}/api/idioms`);
-      setIdioms(response.data);
+      const response = await fetch('/idioms.json');
+      const data: IdiomData[] = await response.json();
+      const recorded = getRecordedSet();
+      setIdioms(data.map(d => ({ ...d, has_recording: recorded.has(d.name) })));
     } catch (error) {
-      console.error("Error fetching idioms:", error);
+      console.error('Error loading idioms:', error);
     }
   };
 
+  const markRecorded = (idiomName: string) => {
+    const recorded = getRecordedSet();
+    recorded.add(idiomName);
+    saveRecordedSet(recorded);
+    setIdioms(prev => prev.map(i =>
+      i.name === idiomName ? { ...i, has_recording: true } : i
+    ));
+  };
+
   const speak = (text: string) => {
-    // 移除特殊符號，讓朗讀更流暢
     const cleanText = text.replace(/[○ㄨ～]/g, ' ');
     const utterance = new SpeechSynthesisUtterance(cleanText);
     utterance.lang = 'zh-TW';
-    utterance.rate = 0.8; // 稍微快一點，0.7 太慢了
+    utterance.rate = 0.8;
     window.speechSynthesis.speak(utterance);
   };
 
@@ -80,17 +106,13 @@ function App() {
     const audioCtx = new (window.AudioContext || (window as any).webkitAudioContext)();
     const oscillator = audioCtx.createOscillator();
     const gainNode = audioCtx.createGain();
-
     oscillator.connect(gainNode);
     gainNode.connect(audioCtx.destination);
-
     oscillator.type = 'sine';
-    oscillator.frequency.setValueAtTime(523.25, audioCtx.currentTime); // C5
-    oscillator.frequency.exponentialRampToValueAtTime(1046.50, audioCtx.currentTime + 0.2); // C6
-    
+    oscillator.frequency.setValueAtTime(523.25, audioCtx.currentTime);
+    oscillator.frequency.exponentialRampToValueAtTime(1046.50, audioCtx.currentTime + 0.2);
     gainNode.gain.setValueAtTime(0.3, audioCtx.currentTime);
     gainNode.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.3);
-
     oscillator.start();
     oscillator.stop(audioCtx.currentTime + 0.3);
   };
@@ -108,55 +130,67 @@ function App() {
 
       mediaRecorder.onstop = async () => {
         const audioBlob = new Blob(audioChunksRef.current, { type: 'audio/webm' });
-        const formData = new FormData();
-        formData.append('file', audioBlob, `${idiomName}.webm`);
-
         try {
-          await axios.post(`${API_BASE}/api/upload-audio/${idiomName}`, formData);
+          const base64 = await blobToBase64(audioBlob);
+          await Filesystem.writeFile({
+            path: `recordings/${idiomName}.webm`,
+            data: base64,
+            directory: Directory.Data,
+            recursive: true,
+          });
           playSuccessSound();
-          fetchIdioms();
+          markRecorded(idiomName);
         } catch (error) {
-          console.error("Error uploading recording:", error);
+          console.error('Error saving recording:', error);
         }
       };
 
       mediaRecorder.start();
       setRecordingIdiom(idiomName);
     } catch (error) {
-      console.error("Error accessing microphone:", error);
-      alert("請允許麥克風權限來錄音喔！");
+      console.error('Error accessing microphone:', error);
+      alert('請允許麥克風權限來錄音喔！');
     }
   };
 
   const stopRecording = () => {
-    if (mediaRecorderRef.current && mediaRecorderRef.current.state === "recording") {
+    if (mediaRecorderRef.current && mediaRecorderRef.current.state === 'recording') {
       mediaRecorderRef.current.stop();
       setRecordingIdiom(null);
       mediaRecorderRef.current.stream.getTracks().forEach(track => track.stop());
     }
   };
 
-  const playRecording = (idiomName: string) => {
-    const audio = new Audio(`${API_BASE}/api/audio/${idiomName}?t=${Date.now()}`);
-    audio.play();
+  const playRecording = async (idiomName: string) => {
+    try {
+      const result = await Filesystem.readFile({
+        path: `recordings/${idiomName}.webm`,
+        directory: Directory.Data,
+      });
+      const base64 = result.data as string;
+      const byteChars = atob(base64);
+      const byteNumbers = Array.from(byteChars, c => c.charCodeAt(0));
+      const byteArray = new Uint8Array(byteNumbers);
+      const blob = new Blob([byteArray], { type: 'audio/webm' });
+      const url = URL.createObjectURL(blob);
+      const audio = new Audio(url);
+      audio.onended = () => URL.revokeObjectURL(url);
+      audio.play();
+    } catch (error) {
+      console.error('Error playing recording:', error);
+    }
   };
 
   const parseMemo = (memo: string) => {
-    if (!memo) return { examples: [], distinction: "" };
-    
-    // 簡單解析：尋找「例句○」之後的文字
+    if (!memo) return { examples: [] };
     const parts = memo.split('例句');
-    const distinction = parts[0] || "";
-    const examplePart = parts[1] || "";
-    
-    // 移除 ○ ㄨ 等符號並分割句子
+    const examplePart = parts[1] || '';
     const examples = examplePart
       .split('\n')
       .map(s => s.trim())
-      .filter(s => s.length > 5) // 過濾掉太短的行
+      .filter(s => s.length > 5)
       .map(s => s.replace(/^[○ㄨ\s]+/, ''));
-    
-    return { examples, distinction };
+    return { examples };
   };
 
   const recordedCount = idioms.filter(i => i.has_recording).length;
@@ -183,7 +217,7 @@ function App() {
                   <Star fill="#4ECDC4" color="#4ECDC4" size={24} />
                 </div>
               )}
-              
+
               <div className="idiom-name" onClick={() => speak(idiom.name)}>
                 {idiom.name} <Volume2 size={24} style={{ color: '#FF6B6B' }} />
               </div>
@@ -202,7 +236,7 @@ function App() {
                     {idiom.meaning}
                   </div>
                 )}
-                
+
                 {idiom.english && (
                   <>
                     <div className="label">🔤 English</div>
@@ -235,7 +269,7 @@ function App() {
                   </button>
                 )}
 
-                <button 
+                <button
                   className={`btn btn-record ${recordingIdiom === idiom.name ? 'recording' : ''}`}
                   onClick={() => recordingIdiom === idiom.name ? stopRecording() : startRecording(idiom.name)}
                 >
@@ -248,6 +282,18 @@ function App() {
       </div>
     </div>
   );
+}
+
+function blobToBase64(blob: Blob): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onloadend = () => {
+      const result = reader.result as string;
+      resolve(result.split(',')[1]);
+    };
+    reader.onerror = reject;
+    reader.readAsDataURL(blob);
+  });
 }
 
 export default App;
