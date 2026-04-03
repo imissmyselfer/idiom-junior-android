@@ -1,6 +1,8 @@
 import { useState, useEffect, useRef } from 'react';
 import { Filesystem, Directory } from '@capacitor/filesystem';
 import { Mic, Play, Speaker, Star, Volume2 } from 'lucide-react';
+import { TextToSpeech } from '@capacitor-community/text-to-speech';
+
 
 interface AnnotatedChar {
   char: string;
@@ -85,6 +87,21 @@ function App() {
     }
   };
 
+  const speak = async (text: string) => {
+  const cleanText = text.replace(/[○ㄨ～]/g, ' ');
+   try {
+    await TextToSpeech.speak({
+      text: cleanText,
+      lang: 'zh-TW',
+      rate: 0.8,
+      pitch: 1.0,
+      volume: 1.0,
+      category: 'ambient',
+    });
+   } catch (e) {
+    console.error('TTS error:', e);
+   }
+  };
   const markRecorded = (idiomName: string) => {
     const recorded = getRecordedSet();
     recorded.add(idiomName);
@@ -92,14 +109,6 @@ function App() {
     setIdioms(prev => prev.map(i =>
       i.name === idiomName ? { ...i, has_recording: true } : i
     ));
-  };
-
-  const speak = (text: string) => {
-    const cleanText = text.replace(/[○ㄨ～]/g, ' ');
-    const utterance = new SpeechSynthesisUtterance(cleanText);
-    utterance.lang = 'zh-TW';
-    utterance.rate = 0.8;
-    window.speechSynthesis.speak(utterance);
   };
 
   const playSuccessSound = () => {
@@ -119,6 +128,9 @@ function App() {
 
   const startRecording = async (idiomName: string) => {
     try {
+      // 停止 TTS，釋放音頻硬體資源再錄音
+      try { await TextToSpeech.stop(); } catch (_) {}
+ 
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
       const mediaRecorder = new MediaRecorder(stream);
       mediaRecorderRef.current = mediaRecorder;
