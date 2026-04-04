@@ -38,8 +38,8 @@ def annotate_text(text):
         })
     return annotated
 
-CSV_PATH = "/home/erin/Working/gemini/idiom-junior/idiom_details.csv"
-JSON_PATH = "/home/erin/Working/gemini/idiom-junior-android/public/idioms.json"
+CSV_PATH = "idiom_details.csv"
+JSON_PATH = "public/idioms.json"
 
 def main():
     if not os.path.exists(CSV_PATH):
