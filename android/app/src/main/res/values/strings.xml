@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">成語練功房</string>
-    <string name="title_activity_main">成語練功房</string>
+    <string name="app_name">暑假成語大挑戰</string>
+    <string name="title_activity_main">暑假成語大挑戰</string>
     <string name="package_name">com.idiomjunior.app</string>
     <string name="custom_url_scheme">com.idiomjunior.app</string>
 </resources>
