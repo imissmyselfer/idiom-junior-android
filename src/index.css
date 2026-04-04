@@ -39,6 +39,47 @@ body {
   text-shadow: 2px 2px 0 var(--accent);
 }
 
+.mode-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.tab {
+  background: #eee;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 15px;
+  font-weight: bold;
+  color: #666;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: var(--secondary);
+  color: white;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: #f0f0f0;
+  border-radius: 15px;
+  padding: 8px 15px;
+  margin-top: 15px;
+  gap: 10px;
+}
+
+.search-bar input {
+  border: none;
+  background: transparent;
+  width: 100%;
+  font-size: 1rem;
+  outline: none;
+  color: var(--text);
+}
+
 /* 成就進度條 */
 .progress-container {
   margin-bottom: 20px;
@@ -248,4 +289,49 @@ body {
   border: 3px solid white;
   box-shadow: 0 4px 10px rgba(0,0,0,0.1);
   transform: rotate(15deg);
+}
+
+.loading-trigger {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+  font-style: italic;
+}
+
+.celebration-box {
+  background: #FFFBEB;
+  border: 4px dashed #F59E0B;
+  border-radius: 25px;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 30px;
+  animation: pulse 1s infinite;
+}
+
+.celebration-box h2 {
+  color: #D97706;
+  margin: 10px 0;
+}
+
+.challenge-badge {
+  position: absolute;
+  top: 10px;
+  left: 20px;
+}
+
+.challenge-badge span {
+  padding: 4px 12px;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.challenge-badge .new {
+  background: #F0FDF4;
+  color: #15803D;
+}
+
+.challenge-badge .review {
+  background: #E0F2FE;
+  color: #0369A1;
 }

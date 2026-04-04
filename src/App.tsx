@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import { Filesystem, Directory } from '@capacitor/filesystem';
-import { Mic, Play, Speaker, Star, Volume2 } from 'lucide-react';
+import { Mic, Play, Search, Speaker, Star, Trophy, Volume2 } from 'lucide-react';
 import { TextToSpeech } from '@capacitor-community/text-to-speech';
 
 
@@ -16,6 +16,7 @@ interface IdiomData {
   pinyin: string;
   meaning: string;
   meaning_annotated: AnnotatedChar[];
+  tag: number;
   english: string;
   memo: string;
 }
@@ -23,6 +24,9 @@ interface IdiomData {
 interface Idiom extends IdiomData {
   has_recording: boolean;
 }
+
+const DAILY_NEW_GOAL = 15;
+const DAILY_REVIEW_GOAL = 5;
 
 const TONE_MARKS = ['ˊ', 'ˇ', 'ˋ', '˙'];
 
@@ -67,25 +71,102 @@ function saveRecordedSet(set: Set<string>) {
 }
 
 function App() {
-  const [idioms, setIdioms] = useState<Idiom[]>([]);
+  const [allIdioms, setAllIdioms] = useState<Idiom[]>([]);
+  const [displayIdioms, setDisplayIdioms] = useState<Idiom[]>([]);
+  const [searchTerm, setSearchTerm] = useState('');
+  const [isChallengeMode, setIsChallengeMode] = useState(true);
+  const [showCelebration, setShowCelebration] = useState(false);
+  const [displayCount, setDisplayCount] = useState(20);
   const [recordingIdiom, setRecordingIdiom] = useState<string | null>(null);
   const mediaRecorderRef = useRef<MediaRecorder | null>(null);
   const audioChunksRef = useRef<Blob[]>([]);
+  const observerTarget = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     loadIdioms();
   }, []);
+
+  const generateDailyTasks = (idioms: Idiom[]) => {
+    const today = new Date().toLocaleDateString('zh-TW');
+    const savedData = localStorage.getItem('daily_tasks');
+    const parsed = savedData ? JSON.parse(savedData) : null;
+
+    if (parsed && parsed.date === today) {
+      const tasks = parsed.ids.map((id: number) => idioms.find(t => t.id === id)).filter(Boolean);
+      setDisplayIdioms(tasks);
+      checkCompletion(tasks);
+      return;
+    }
+
+    const unrecorded = idioms.filter(i => !i.has_recording);
+    const recorded = idioms.filter(i => i.has_recording);
+
+    const newTasks = unrecorded.slice(0, DAILY_NEW_GOAL);
+    const reviewTasks = [...recorded]
+      .sort(() => 0.5 - Math.random())
+      .slice(0, DAILY_REVIEW_GOAL);
+
+    const dailyTasks = [...newTasks, ...reviewTasks];
+    setDisplayIdioms(dailyTasks);
+    
+    localStorage.setItem('daily_tasks', JSON.stringify({
+      date: today,
+      ids: dailyTasks.map(t => t.id)
+    }));
+    
+    checkCompletion(dailyTasks);
+  };
+
+  const checkCompletion = (tasks: Idiom[]) => {
+    if (tasks.length > 0 && tasks.every(t => t.has_recording)) {
+      setShowCelebration(true);
+    } else {
+      setShowCelebration(false);
+    }
+  };
+
+  useEffect(() => {
+    if (isChallengeMode) return; // In challenge mode, we don't use infinite scroll on filtered results
+
+    const observer = new IntersectionObserver(
+      entries => {
+        if (entries[0].isIntersecting) {
+          setDisplayCount(prev => prev + 20);
+        }
+      },
+      { threshold: 1.0 }
+    );
+
+    if (observerTarget.current) {
+      observer.observe(observerTarget.current);
+    }
+
+    return () => observer.disconnect();
+  }, [allIdioms, searchTerm, isChallengeMode]);
 
   const loadIdioms = async () => {
     try {
       const response = await fetch('/idioms.json');
       const data: IdiomData[] = await response.json();
       const recorded = getRecordedSet();
-      setIdioms(data.map(d => ({ ...d, has_recording: recorded.has(d.name) })));
+      const idiomsWithRecording = data.map(d => ({ ...d, has_recording: recorded.has(d.name) }));
+      
+      const sorted = [...idiomsWithRecording].sort((a, b) => (a.tag || 99) - (b.tag || 99) || a.id - b.id);
+      setAllIdioms(sorted);
+      generateDailyTasks(sorted);
     } catch (error) {
       console.error('Error loading idioms:', error);
     }
   };
+
+  const filteredIdioms = allIdioms.filter(i => 
+    i.name.includes(searchTerm) || 
+    i.pinyin.includes(searchTerm) || 
+    i.bopomofo.includes(searchTerm) ||
+    i.meaning.includes(searchTerm)
+  );
+
+  const displayedIdioms = isChallengeMode ? displayIdioms : filteredIdioms.slice(0, displayCount);
 
   const speak = async (text: string) => {
   const cleanText = text.replace(/[○ㄨ～]/g, ' ');
@@ -106,9 +187,16 @@ function App() {
     const recorded = getRecordedSet();
     recorded.add(idiomName);
     saveRecordedSet(recorded);
-    setIdioms(prev => prev.map(i =>
+    
+    setAllIdioms(prev => prev.map(i =>
       i.name === idiomName ? { ...i, has_recording: true } : i
     ));
+
+    setDisplayIdioms(prev => {
+      const next = prev.map(i => i.name === idiomName ? { ...i, has_recording: true } : i);
+      checkCompletion(next);
+      return next;
+    });
   };
 
   const playSuccessSound = () => {
@@ -205,25 +293,92 @@ function App() {
     return { examples };
   };
 
-  const recordedCount = idioms.filter(i => i.has_recording).length;
-  const progressPercent = idioms.length > 0 ? (recordedCount / idioms.length) * 100 : 0;
+  const recordedCount = allIdioms.filter(i => i.has_recording).length;
+  const completedToday = displayIdioms.filter(i => i.has_recording).length;
+  const progressPercent = isChallengeMode 
+    ? (displayIdioms.length > 0 ? (completedToday / displayIdioms.length) * 100 : 0)
+    : (allIdioms.length > 0 ? (recordedCount / allIdioms.length) * 100 : 0);
 
   return (
     <div className="container">
       <div className="header">
-        <h1>成語練功房 <Volume2 color="#4ECDC4" size={32} /></h1>
-        <p>學習進度：<b>{recordedCount}</b> / {idioms.length}</p>
-        <div className="progress-container">
-          <div className="progress-bar" style={{ width: `${progressPercent}%` }}></div>
+        <h1>{isChallengeMode ? '暑假成語大挑戰' : '成語練功房'} <Volume2 color="#4ECDC4" size={32} /></h1>
+        
+        <div className="mode-tabs">
+          <button 
+            className={`tab ${isChallengeMode ? 'active' : ''}`}
+            onClick={() => setIsChallengeMode(true)}
+          >
+            今日挑戰
+          </button>
+          <button 
+            className={`tab ${!isChallengeMode ? 'active' : ''}`}
+            onClick={() => {
+              setIsChallengeMode(false);
+              setSearchTerm('');
+            }}
+          >
+            成語字典
+          </button>
+        </div>
+
+        {isChallengeMode ? (
+          <>
+            <div style={{ marginTop: '10px', fontSize: '1.1rem' }}>
+              今日任務：<b style={{ color: '#FF6B6B', fontSize: '1.5rem' }}>{completedToday}</b> / {displayIdioms.length}
+            </div>
+            <div className="progress-container" style={{ marginTop: '15px' }}>
+              <div className="progress-bar" style={{ width: `${progressPercent}%` }}></div>
+            </div>
+            <p style={{ fontSize: '0.9rem', color: '#888' }}>暑假總進度：{recordedCount} / {allIdioms.length}</p>
+          </>
+        ) : (
+          <>
+            <p>學習進度：<b>{recordedCount}</b> / {allIdioms.length}</p>
+            <div className="progress-container">
+              <div className="progress-bar" style={{ width: `${progressPercent}%` }}></div>
+            </div>
+          </>
+        )}
+
+        <div className="search-bar">
+          <Search size={20} color="#999" />
+          <input 
+            type="text" 
+            placeholder="搜尋成語、拼音或意思..." 
+            value={searchTerm}
+            onChange={(e) => {
+              setSearchTerm(e.target.value);
+              setIsChallengeMode(false);
+              setDisplayCount(20);
+            }}
+          />
         </div>
       </div>
 
+      {isChallengeMode && showCelebration && (
+        <div className="celebration-box">
+          <Trophy color="#F59E0B" size={64} style={{ margin: '0 auto' }} />
+          <h2>太棒了！今日挑戰達成！</h2>
+          <p>你今天表現得超級優秀，明天也要繼續加油喔！🎉</p>
+        </div>
+      )}
+
       <div className="idiom-list">
-        {idioms.map((idiom) => {
+        {displayedIdioms.map((idiom, index) => {
           const { examples } = parseMemo(idiom.memo);
+          const isReview = isChallengeMode && index >= DAILY_NEW_GOAL;
 
           return (
-            <div key={idiom.id} className={`idiom-card ${idiom.has_recording ? 'completed' : ''}`}>
+            <div key={`${idiom.id}-${index}`} className={`idiom-card ${idiom.has_recording ? 'completed' : ''}`}>
+              {isChallengeMode && (
+                <div className="challenge-badge">
+                  <span className={isReview ? 'review' : 'new'}>
+                    {isReview ? '🔄 溫故知新' : '🆕 今日挑戰'}
+                  </span>
+                </div>
+              )}
+
               {idiom.has_recording && (
                 <div className="star-badge">
                   <Star fill="#4ECDC4" color="#4ECDC4" size={24} />
@@ -291,6 +446,11 @@ function App() {
             </div>
           );
         })}
+        {!isChallengeMode && displayCount < filteredIdioms.length && (
+          <div ref={observerTarget} className="loading-trigger">
+            載入更多成語...
+          </div>
+        )}
       </div>
     </div>
   );
