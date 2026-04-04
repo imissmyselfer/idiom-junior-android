@@ -18,16 +18,23 @@ def annotate_text(text):
     chars = list(text)
     # Style.BOPOMOFO gives phonetic symbols
     bp_list = pinyin(text, style=Style.BOPOMOFO, heteronym=False)
+    # Style.TONE gives pinyin with marks
+    py_list = pinyin(text, style=Style.TONE, heteronym=False)
     
     annotated = []
-    for char, bp in zip(chars, bp_list):
+    for char, bp, py in zip(chars, bp_list, py_list):
         bopomofo = bp[0] if bp[0] != char else ""
+        pinyin_val = py[0] if py[0] != char else ""
         # Handle cases where pypinyin might return the char itself for punctuation
         if bopomofo == char:
             bopomofo = ""
+        if pinyin_val == char:
+            pinyin_val = ""
+            
         annotated.append({
             "char": char,
-            "bopomofo": bopomofo
+            "bopomofo": bopomofo,
+            "pinyin": pinyin_val
         })
     return annotated
 

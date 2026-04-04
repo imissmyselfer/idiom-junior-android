@@ -1,12 +1,13 @@
 import { useState, useEffect, useRef } from 'react';
 import { Filesystem, Directory } from '@capacitor/filesystem';
-import { Mic, Play, Search, Speaker, Star, Trophy, Volume2 } from 'lucide-react';
+import { EyeOff, Languages, Mic, Play, Search, Speaker, Star, Trophy, Type, Volume2 } from 'lucide-react';
 import { TextToSpeech } from '@capacitor-community/text-to-speech';
 
 
 interface AnnotatedChar {
   char: string;
   bopomofo: string;
+  pinyin: string;
 }
 
 interface IdiomData {
@@ -38,19 +39,31 @@ function reorderTone(bopomofo: string): string {
   return bopomofo;
 }
 
-function RubyText({ annotated, onClick }: { annotated: AnnotatedChar[]; onClick: () => void }) {
+type DisplayMode = 'bopomofo' | 'pinyin' | 'none';
+
+function RubyText({ 
+  annotated, 
+  onClick, 
+  mode 
+}: { 
+  annotated: AnnotatedChar[]; 
+  onClick: () => void; 
+  mode: DisplayMode 
+}) {
   return (
     <div className="meaning-box ruby-meaning" onClick={onClick}>
-      {annotated.map((item, i) =>
-        item.bopomofo ? (
+      {annotated.map((item, i) => {
+        const annotation = mode === 'bopomofo' ? reorderTone(item.bopomofo) : (mode === 'pinyin' ? item.pinyin : '');
+        
+        return annotation ? (
           <ruby key={i}>
             {item.char}
-            <rt>{reorderTone(item.bopomofo)}</rt>
+            <rt>{annotation}</rt>
           </ruby>
         ) : (
           <span key={i}>{item.char}</span>
-        )
-      )}
+        );
+      })}
     </div>
   );
 }
@@ -76,6 +89,9 @@ function App() {
   const [searchTerm, setSearchTerm] = useState('');
   const [isChallengeMode, setIsChallengeMode] = useState(true);
   const [showCelebration, setShowCelebration] = useState(false);
+  const [displayMode, setDisplayMode] = useState<DisplayMode>(() => {
+    return (localStorage.getItem('display_mode') as DisplayMode) || 'bopomofo';
+  });
   const [displayCount, setDisplayCount] = useState(20);
   const [recordingIdiom, setRecordingIdiom] = useState<string | null>(null);
   const mediaRecorderRef = useRef<MediaRecorder | null>(null);
@@ -85,6 +101,10 @@ function App() {
   useEffect(() => {
     loadIdioms();
   }, []);
+
+  useEffect(() => {
+    localStorage.setItem('display_mode', displayMode);
+  }, [displayMode]);
 
   const generateDailyTasks = (idioms: Idiom[]) => {
     const today = new Date().toLocaleDateString('zh-TW');
@@ -322,6 +342,28 @@ function App() {
           </button>
         </div>
 
+        {/* 顯示模式切換區 */}
+        <div className="display-mode-selector">
+          <button 
+            onClick={() => setDisplayMode('bopomofo')}
+            className={displayMode === 'bopomofo' ? 'active' : ''}
+          >
+            <Languages size={18} /> 注音
+          </button>
+          <button 
+            onClick={() => setDisplayMode('pinyin')}
+            className={displayMode === 'pinyin' ? 'active' : ''}
+          >
+            <Type size={18} /> 拼音
+          </button>
+          <button 
+            onClick={() => setDisplayMode('none')}
+            className={displayMode === 'none' ? 'active' : ''}
+          >
+            <EyeOff size={18} /> 隱藏
+          </button>
+        </div>
+
         {isChallengeMode ? (
           <>
             <div style={{ marginTop: '10px', fontSize: '1.1rem' }}>
@@ -395,9 +437,9 @@ function App() {
               </div>
 
               <div className="info-section">
-                <div className="label">📖 意思 (點擊朗讀)</div>
+                <div className="label">📖 意思 (可切換顯示模式)</div>
                 {idiom.meaning_annotated?.length > 0 ? (
-                  <RubyText annotated={idiom.meaning_annotated} onClick={() => speak(idiom.meaning)} />
+                  <RubyText annotated={idiom.meaning_annotated} onClick={() => speak(idiom.meaning)} mode={displayMode} />
                 ) : (
                   <div className="meaning-box" onClick={() => speak(idiom.meaning)}>
                     {idiom.meaning}
