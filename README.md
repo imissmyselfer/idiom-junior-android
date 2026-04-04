@@ -10,6 +10,11 @@
 
 ## ✨ 核心特色
 
+<p align="center">
+  <img src="screenshots/Screenshot_20260404_135317.png" width="300" alt="主畫面" style="margin-right: 20px;" />
+  <img src="screenshots/Screenshot_20260404_135358.png" width="300" alt="挑戰模式" />
+</p>
+
 ### 🏆 暑假成語大挑戰 (Summer Challenge)
 - **智能分配任務**：每日自動挑選 15 個新成語與 5 個複習成語。
 - **成就系統**：完成當日挑戰可獲得獎盃勳章，追蹤暑假總體進度。
