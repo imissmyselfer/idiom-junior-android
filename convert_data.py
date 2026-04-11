@@ -61,12 +61,14 @@ def main():
                 english = row.get('english', '')
                 memo = row.get('memo', '')
                 
-                # Generate annotated meaning
+                # Generate annotated name and meaning
+                name_annotated = annotate_text(name)
                 meaning_annotated = annotate_text(meaning)
                 
                 idioms.append({
                     "id": idiom_id,
                     "name": name,
+                    "name_annotated": name_annotated,
                     "bopomofo": bopomofo,
                     "pinyin": pinyin_str,
                     "meaning": meaning,

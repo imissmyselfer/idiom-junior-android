@@ -39,6 +39,13 @@ body {
   text-shadow: 2px 2px 0 var(--accent);
 }
 
+.sub-h1 {
+  font-size: 0.9rem;
+  color: #bbb;
+  margin-top: 2px;
+  font-weight: bold;
+}
+
 .mode-tabs {
   display: flex;
   justify-content: center;
@@ -54,11 +61,13 @@ body {
   font-weight: bold;
   color: #666;
   cursor: pointer;
+  box-shadow: 0 4px 0 #ddd;
 }
 
 .tab.active {
   background: var(--secondary);
   color: white;
+  box-shadow: 0 4px 0 #3dbbb2;
 }
 
 .display-mode-selector {
@@ -81,15 +90,19 @@ body {
   font-weight: bold;
   cursor: pointer;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  gap: 5px;
-  transition: all 0.2s;
+  gap: 2px;
 }
 
 .display-mode-selector button.active {
   background: var(--secondary);
   color: white;
+}
+
+.display-mode-selector button small {
+  font-size: 0.6rem;
+  opacity: 0.8;
 }
 
 .search-bar {
@@ -111,7 +124,6 @@ body {
   color: var(--text);
 }
 
-/* 成就進度條 */
 .progress-container {
   margin-bottom: 20px;
   background: #eee;
@@ -127,7 +139,6 @@ body {
   transition: width 0.5s ease-in-out;
 }
 
-/* 泡泡卡片 */
 .idiom-card {
   background: white;
   border-radius: 30px;
@@ -136,17 +147,11 @@ body {
   border: 4px solid var(--secondary);
   box-shadow: 0 10px 0 var(--secondary);
   position: relative;
-  transition: transform 0.1s;
 }
 
 .idiom-card.completed {
   border-color: var(--success);
   box-shadow: 0 10px 0 var(--success);
-}
-
-.idiom-card:active {
-  transform: translateY(5px);
-  box-shadow: 0 5px 0 var(--secondary);
 }
 
 .idiom-name {
@@ -194,22 +199,11 @@ body {
   margin-bottom: 15px;
   border: 2px dashed #eee;
   cursor: pointer;
-  transition: background 0.2s;
 }
 
-.meaning-box:hover {
-  background: #f0f0f0;
-}
-
-/* 兒童課本注音樣式 - 橫書，注音在字右邊 */
 .ruby-meaning {
   font-size: 1.4rem;
   line-height: 3;
-}
-
-.ruby-meaning ruby {
-  ruby-align: center;
-  ruby-position: inter-character;
 }
 
 .ruby-meaning rt {
@@ -228,7 +222,6 @@ body {
   font-weight: bold;
   color: #888;
   margin-bottom: 5px;
-  margin-left: 5px;
 }
 
 .english-box {
@@ -240,12 +233,6 @@ body {
   color: #2c3e50;
   margin-bottom: 15px;
   border-left: 4px solid #3498db;
-}
-
-.examples-container {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
 }
 
 .example-item {
@@ -260,15 +247,9 @@ body {
   align-items: center;
   gap: 10px;
   border: 1px solid #c6f6d5;
-  transition: all 0.2s;
+  margin-bottom: 5px;
 }
 
-.example-item:hover {
-  background: #c6f6d5;
-  transform: translateX(5px);
-}
-
-/* 按鈕按起來像玩具 */
 .controls {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -278,14 +259,15 @@ body {
 .btn {
   border: none;
   border-radius: 20px;
-  padding: 15px 10px;
+  padding: 12px 8px;
   font-size: 1.1rem;
   font-weight: bold;
   cursor: pointer;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: 2px;
   transition: all 0.2s;
   color: white;
 }
@@ -295,15 +277,15 @@ body {
 .btn-record.recording { background: #555; box-shadow: 0 5px 0 #333; animation: pulse 1s infinite; }
 .btn-playback { background: var(--success); box-shadow: 0 5px 0 #e68a2e; }
 
+.btn small {
+  font-size: 0.7rem;
+  opacity: 0.9;
+  font-weight: normal;
+}
+
 .btn:active {
   transform: translateY(3px);
   box-shadow: 0 2px 0 transparent;
-}
-
-@keyframes pulse {
-  0% { transform: scale(1); }
-  50% { transform: scale(1.02); }
-  100% { transform: scale(1); }
 }
 
 .star-badge {
@@ -322,13 +304,6 @@ body {
   transform: rotate(15deg);
 }
 
-.loading-trigger {
-  text-align: center;
-  padding: 20px;
-  color: #888;
-  font-style: italic;
-}
-
 .celebration-box {
   background: #FFFBEB;
   border: 4px dashed #F59E0B;
@@ -336,12 +311,6 @@ body {
   padding: 20px;
   text-align: center;
   margin-bottom: 30px;
-  animation: pulse 1s infinite;
-}
-
-.celebration-box h2 {
-  color: #D97706;
-  margin: 10px 0;
 }
 
 .challenge-badge {
@@ -355,14 +324,4 @@ body {
   border-radius: 10px;
   font-size: 0.8rem;
   font-weight: bold;
-}
-
-.challenge-badge .new {
-  background: #F0FDF4;
-  color: #15803D;
-}
-
-.challenge-badge .review {
-  background: #E0F2FE;
-  color: #0369A1;
 }

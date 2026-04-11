@@ -13,6 +13,7 @@ interface AnnotatedChar {
 interface IdiomData {
   id: number;
   name: string;
+  name_annotated: AnnotatedChar[];
   bopomofo: string;
   pinyin: string;
   meaning: string;
@@ -26,7 +27,7 @@ interface Idiom extends IdiomData {
   has_recording: boolean;
 }
 
-const DAILY_NEW_GOAL = 15;
+const DAILY_NEW_GOAL = 5;
 const DAILY_REVIEW_GOAL = 5;
 
 const TONE_MARKS = ['ˊ', 'ˇ', 'ˋ', '˙'];
@@ -111,7 +112,7 @@ function App() {
     const savedData = localStorage.getItem('daily_tasks');
     const parsed = savedData ? JSON.parse(savedData) : null;
 
-    if (parsed && parsed.date === today) {
+    if (parsed && parsed.date === today && parsed.ids.length === (DAILY_NEW_GOAL + DAILY_REVIEW_GOAL)) {
       const tasks = parsed.ids.map((id: number) => idioms.find(t => t.id === id)).filter(Boolean);
       setDisplayIdioms(tasks);
       checkCompletion(tasks);
@@ -322,14 +323,17 @@ function App() {
   return (
     <div className="container">
       <div className="header">
-        <h1>{isChallengeMode ? '暑假成語大挑戰' : '成語練功房'} <Volume2 color="#4ECDC4" size={32} /></h1>
+        <h1>
+          {isChallengeMode ? '今日挑戰' : '成語字典'}
+          <div className="sub-h1">{isChallengeMode ? 'Daily Challenge' : 'Idiom Dictionary'}</div>
+        </h1>
         
         <div className="mode-tabs">
           <button 
             className={`tab ${isChallengeMode ? 'active' : ''}`}
             onClick={() => setIsChallengeMode(true)}
           >
-            今日挑戰
+            任務 Tasks
           </button>
           <button 
             className={`tab ${!isChallengeMode ? 'active' : ''}`}
@@ -338,7 +342,7 @@ function App() {
               setSearchTerm('');
             }}
           >
-            成語字典
+            字典 Library
           </button>
         </div>
 
@@ -348,35 +352,35 @@ function App() {
             onClick={() => setDisplayMode('bopomofo')}
             className={displayMode === 'bopomofo' ? 'active' : ''}
           >
-            <Languages size={18} /> 注音
+            <Languages size={18} /> 注音 <small>Zhuyin</small>
           </button>
           <button 
             onClick={() => setDisplayMode('pinyin')}
             className={displayMode === 'pinyin' ? 'active' : ''}
           >
-            <Type size={18} /> 拼音
+            <Type size={18} /> 拼音 <small>Pinyin</small>
           </button>
           <button 
             onClick={() => setDisplayMode('none')}
             className={displayMode === 'none' ? 'active' : ''}
           >
-            <EyeOff size={18} /> 隱藏
+            <EyeOff size={18} /> 隱藏 <small>Hide</small>
           </button>
         </div>
 
         {isChallengeMode ? (
           <>
             <div style={{ marginTop: '10px', fontSize: '1.1rem' }}>
-              今日任務：<b style={{ color: '#FF6B6B', fontSize: '1.5rem' }}>{completedToday}</b> / {displayIdioms.length}
+              今日進度 Today's Goal: <b style={{ color: '#FF6B6B', fontSize: '1.5rem' }}>{completedToday}</b> / {displayIdioms.length}
             </div>
             <div className="progress-container" style={{ marginTop: '15px' }}>
               <div className="progress-bar" style={{ width: `${progressPercent}%` }}></div>
             </div>
-            <p style={{ fontSize: '0.9rem', color: '#888' }}>暑假總進度：{recordedCount} / {allIdioms.length}</p>
+            <p style={{ fontSize: '0.9rem', color: '#888' }}>總進度 Total Progress: {recordedCount} / {allIdioms.length}</p>
           </>
         ) : (
           <>
-            <p>學習進度：<b>{recordedCount}</b> / {allIdioms.length}</p>
+            <p>學習進度 Learning Progress: <b>{recordedCount}</b> / {allIdioms.length}</p>
             <div className="progress-container">
               <div className="progress-bar" style={{ width: `${progressPercent}%` }}></div>
             </div>
@@ -387,7 +391,7 @@ function App() {
           <Search size={20} color="#999" />
           <input 
             type="text" 
-            placeholder="搜尋成語、拼音或意思..." 
+            placeholder="Search Idioms, Pinyin, or Meaning..." 
             value={searchTerm}
             onChange={(e) => {
               setSearchTerm(e.target.value);
@@ -401,8 +405,9 @@ function App() {
       {isChallengeMode && showCelebration && (
         <div className="celebration-box">
           <Trophy color="#F59E0B" size={64} style={{ margin: '0 auto' }} />
-          <h2>太棒了！今日挑戰達成！</h2>
-          <p>你今天表現得超級優秀，明天也要繼續加油喔！🎉</p>
+          <h2>太棒了！達成目標！</h2>
+          <p>Great Job! Goal Completed!</p>
+          <p>You did amazing today! 🎉</p>
         </div>
       )}
 
@@ -416,7 +421,7 @@ function App() {
               {isChallengeMode && (
                 <div className="challenge-badge">
                   <span className={isReview ? 'review' : 'new'}>
-                    {isReview ? '🔄 溫故知新' : '🆕 今日挑戰'}
+                    {isReview ? '🔄 溫故知新 Review' : '🆕 今日挑戰 New'}
                   </span>
                 </div>
               )}
@@ -437,7 +442,7 @@ function App() {
               </div>
 
               <div className="info-section">
-                <div className="label">📖 意思 (可切換顯示模式)</div>
+                <div className="label">📖 意思 Definition</div>
                 {idiom.meaning_annotated?.length > 0 ? (
                   <RubyText annotated={idiom.meaning_annotated} onClick={() => speak(idiom.meaning)} mode={displayMode} />
                 ) : (
@@ -448,14 +453,14 @@ function App() {
 
                 {idiom.english && (
                   <>
-                    <div className="label">🔤 English</div>
+                    <div className="label">🔤 English Translation</div>
                     <div className="english-box">{idiom.english}</div>
                   </>
                 )}
 
                 {examples.length > 0 && (
                   <>
-                    <div className="label">💡 例句 (點擊朗讀)</div>
+                    <div className="label">💡 例句 Examples</div>
                     <div className="examples-container">
                       {examples.map((ex, idx) => (
                         <div key={idx} className="example-item" onClick={() => speak(ex)}>
@@ -469,12 +474,12 @@ function App() {
 
               <div className="controls">
                 <button className="btn btn-tts" onClick={() => speak(idiom.name)}>
-                  <Speaker size={20} /> 老師唸法
+                  <Speaker size={20} /> 老師唸法 <small>Listen</small>
                 </button>
 
                 {idiom.has_recording && (
                   <button className="btn btn-playback" onClick={() => playRecording(idiom.name)}>
-                    <Play size={20} /> 聽我練習
+                    <Play size={20} /> 聽我練習 <small>Playback</small>
                   </button>
                 )}
 
@@ -482,7 +487,8 @@ function App() {
                   className={`btn btn-record ${recordingIdiom === idiom.name ? 'recording' : ''}`}
                   onClick={() => recordingIdiom === idiom.name ? stopRecording() : startRecording(idiom.name)}
                 >
-                  <Mic size={20} /> {recordingIdiom === idiom.name ? '停止' : '錄製練習'}
+                  <Mic size={20} /> 
+                  {recordingIdiom === idiom.name ? '停止 Stop' : '錄製練習 Record'}
                 </button>
               </div>
             </div>
@@ -490,7 +496,7 @@ function App() {
         })}
         {!isChallengeMode && displayCount < filteredIdioms.length && (
           <div ref={observerTarget} className="loading-trigger">
-            載入更多成語...
+            載入更多 Loading More...
           </div>
         )}
       </div>
