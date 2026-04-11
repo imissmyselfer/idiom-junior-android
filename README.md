@@ -13,6 +13,7 @@ A dedicated idiom learning Android app for children, featuring **voice recording
 
 <p align="center">
   <img src="screenshots/Screenshot_20260404_135317.png" width="300" alt="主畫面" style="margin-right: 20px;" />
+  <img src="screenshots/Screenshot_20260404_135358.png" width="300" alt="挑戰模式" />
 </p>
 
 ### 🏆 每日挑戰 (Daily Challenge)
